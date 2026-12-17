@@ -1,0 +1,7 @@
+accession	repository	technique	material	role_in_project	reference_doi	license
+PXD014943	PRIDE	PCT-SWATH	FFPE (lymph node/tissue)	core: six candidate survival proteins	10.1002/1878-0261.12570	CC0
+PXD012317	PRIDE	nanoLC-SWATH-MS	FFPE (primary B cells)	8-protein cell-of-origin (COO) signature	10.1038/s41598-020-64212-z	CC0
+PXD004936	PRIDE	nanoLC-SWATH-MS	cell lines, cryosections, FFPE	Burkitt vs DLBCL comparison	10.1021/acs.jproteome.6b00164	CC0
+PXD025756	PRIDE	to be confirmed	primary CLL	secondary (assess later)		CC0
+PXD051795	PRIDE	to be confirmed	spatial proteomics, lymph node	secondary (assess later)		CC0
+PXD036735	PRIDE	to be confirmed	plasma extracellular vesicles	secondary (assess later)		CC0

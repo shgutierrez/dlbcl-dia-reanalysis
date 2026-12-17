@@ -1,0 +1,28 @@
+# Data: downloaded by script, never versioned
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Generated results (version only final outputs, on purpose)
+results/figures/*
+results/tables/*
+!results/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+
+# OS
+.DS_Store
+Thumbs.db
