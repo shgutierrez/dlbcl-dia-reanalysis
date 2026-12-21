@@ -36,12 +36,13 @@ sensitivity analysis; the primary analysis uses the published matrices.
 
 ## Stages and go/no-go criteria
 
-**Stage 0 — pilot (4 runs, ~8 GB, ~1 h download).** Two samples, each with its technical
-duplicate. Measure peak RAM, time per run and number of precursors/proteins.
+**Stage 0 — pilot (4 runs, ~8 GB).** Two patients, two tissue regions each (runs are
+multi-region samples, not technical duplicates; see
+[the Phase 0 audit](phase0-audit-pxd014943.md)). Measure peak RAM, time per run and number of precursors/proteins.
 Go to stage 1 if peak RAM stays below ~6.5 GB and time per run is below ~60 min.
 
-**Stage 1 — method concordance (~30 runs, ~60 GB).** 15 samples with both technical duplicates,
-chosen at random with a fixed seed, stratified by cohort. Downloaded overnight, processed in
+**Stage 1 — method concordance (~30 runs, ~60 GB).** 15 patients with two tissue regions each,
+chosen at random with a fixed seed, stratified by tumour type and preparation batch. Downloaded overnight, processed in
 batches of ~10 runs.
 
 Pre-specified statistics, per protein and highlighted for the 16 survival proteins:
@@ -49,20 +50,20 @@ Pre-specified statistics, per protein and highlighted for the 16 survival protei
 - Lin's concordance correlation coefficient (CCC) and Spearman correlation between published
   values and each reprocessed summary, on log2 scale after per-sample median centring.
 - Bland-Altman bias and 95% limits of agreement.
-- Reference ceiling: technical-duplicate agreement within each pipeline (CCC between duplicate
-  injections). A pipeline difference smaller than duplicate noise is not interpretable as a
-  pipeline effect.
+- Reference: agreement between tissue regions of the same tumour within each pipeline (CCC
+  between regions). This mixes technical noise with intra-tumour heterogeneity, so it is an
+  upper bound on noise, not a pure technical ceiling.
 - Stage 1 cannot test survival (15 patients is far too few); it tests whether the numbers agree.
 
 **Stage 2 — full PXD014943 (113 runs, ~221 GB), optional.** Nightly batches of ~20 runs
-(~40 GB, ~5 h download each), roughly one to two weeks end to end. Enables the statistically
-interesting endpoint: within-cohort Cox models for the six candidates (HR per SD) computed from
-published values, reprocessed best flier and reprocessed MaxLFQ, compared side by side with the
-same model specification as the primary analysis.
+(~40 GB, ~5 h download each), roughly one to two weeks end to end. Enables patient-level
+comparisons (published values, reprocessed best flier, reprocessed MaxLFQ) with the same model
+specification as the primary analysis. Survival modelling depends on obtaining follow-up
+data, which the deposit lacks (see the Phase 0 audit).
 
 ## Open checks before stage 0
 
-- Confirm in the SDRF (`PXD014943_community_annotated.sdrf.tsv`) how runs map to patients,
-  technical duplicates and cohort.
+- Done: the SDRF lacks the run-to-patient map; Table S6 (b) provides it (see the Phase 0
+  audit).
 - Confirm that Table S6 covers all 113 maps and contains protein identifiers that map to the
   library.
