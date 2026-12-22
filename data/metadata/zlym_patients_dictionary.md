@@ -1,5 +1,16 @@
 # Data dictionary: `data/interim/zlym_patients.csv`
 
+## Provenance of this step
+
+This ETL exists because of an active review decision by the project lead (@shgutierrez),
+made on 2026-12-22. After the ZLYM cohort was first described as suitable for a full
+survival analysis, she requested a formal review of that claim. The review showed that
+the claim rested on the columns available, not on an event count. She then asked for an
+exact count of deaths, which gave 12 events among 52 patients (enough for a valid but
+small Cox model) and exposed inconsistent cell-of-origin labels. She asked for this ETL
+to fix them. The correction and the code were developed jointly with an AI assistant
+(Claude, Anthropic), under her direction and review.
+
 Built by [`src/etl/zlym_patients.py`](../../src/etl/zlym_patients.py) from Zhu et al. 2019,
 Table S7 (`MOL2-13-2305-s008.xlsx`, sheet `(a)patients`), the ZLYM (Chinese) DLBCL cohort.
 One row per patient (52 rows).
