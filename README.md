@@ -28,6 +28,10 @@ The answer is informative either way. If they replicate, the markers gain multi-
 
 Secondary candidates and details for each accession: [`data/metadata/accessions.tsv`](data/metadata/accessions.tsv).
 
+## First results
+
+**OpenSWATH pilot (December 2026).** One PXD014943 run was reprocessed from the raw file with open tools on Galaxy, giving 1,950 proteins at 1% FDR. Methods, quality-control plots and limits: [`results/openswath-pilot`](results/openswath-pilot/).
+
 ## Work plan
 
 | Phase | Goal | Deliverable |
