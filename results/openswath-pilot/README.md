@@ -122,13 +122,30 @@ GOLM1 and MAP1A had no evidence of their own.
   the TripleTOF 6600.
 - The full export and the `.osw` files are not included because of their size.
 
-## Next step
+## Next step: a second run with the authors' extraction tolerance
 
-The same run will be processed again with settings chosen for the TripleTOF 6600, starting from
-those reported by Zhu *et al.* (for example, a 300 s retention time window and a 0.05 Da extraction
-tolerance). The settings will be written down **before** looking at the new results, and this pilot
-will serve as the baseline. The question is: **how much does the configuration change the list of
-proteins?**
+*Written on 2026-12-28, before looking at any result of the second run.*
+
+The same file will be processed again with **one change**: the fragment ion extraction window goes
+from 50 ppm (tool default) to **0.05 Th**, the tolerance that Zhu *et al.* report for their TripleTOF
+data, read here as the full window width. At m/z 500, this is about twice as wide as before (50 ppm
+is 0.025 Th there). Everything else
+stays the same, including the library, the calibration peptides and the LDA classifier, so that any
+difference can be traced to this setting.
+
+The authors also report a 300 s retention time window. This pilot used 600 s as the full width,
+which means 300 s to each side. The article does not say which of the two it means, so this setting
+is not changed.
+
+What will be compared, with the same filters as above:
+
+1. proteins with at least one unique peptide, and those with two or more;
+2. how many proteins are found in both runs, and in only one of them;
+3. the correlation with `wlym3` in Table S6;
+4. the number of unique peptides for the six candidate proteins.
+
+More proteins will not automatically mean a better setting. The error-rate plots and the agreement
+with `wlym3` will be considered together with the counts.
 
 ## Credits
 
