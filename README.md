@@ -2,7 +2,7 @@
 
 **Integrative reanalysis of public DIA/SWATH proteomes of diffuse large B-cell lymphoma (DLBCL)**
 
-> **Status:** starting (December 2026) · **Nature:** 100% computational reanalysis of public data · **Data:** PRIDE/ProteomeXchange, CC0
+> **Status:** starting (December 2026) · **Nature:** 100% computational reanalysis of public data · **Data:** PRIDE/ProteomeXchange, license per dataset ([see table](#data))
 
 ---
 
@@ -20,11 +20,15 @@ The answer is informative either way. If they replicate, the markers gain multi-
 
 ## Data
 
-| Accession | Contents | Role in the project |
-|---|---|---|
-| [PXD014943](https://www.ebi.ac.uk/pride/archive/projects/PXD014943) | 113 PCT-SWATH maps of DLBCL in FFPE; Swiss (n = 41) and Chinese (n = 52) cohorts | Core: the six candidate survival proteins |
-| [PXD012317](https://www.ebi.ac.uk/pride/archive/projects/PXD012317) | Cell-of-origin (COO) subtyping in FFPE, nanoLC-SWATH-MS | 8-protein COO signature ([Reinders et al., 2020](https://doi.org/10.1038/s41598-020-64212-z)) |
-| [PXD004936](https://www.ebi.ac.uk/pride/archive/projects/PXD004936) | Metaboproteomics of Burkitt and DLBCL (cell lines, cryosections, FFPE) | Context and protein overlap ([Schwarzfischer et al., 2017](https://doi.org/10.1021/acs.jproteome.6b00164)) |
+| Accession | Contents | Role in the project | License |
+|---|---|---|---|
+| [PXD014943](https://www.ebi.ac.uk/pride/archive/projects/PXD014943) | 113 PCT-SWATH maps of DLBCL in FFPE, Swiss cohort (41 patients). The Chinese cohort of the same study (52 patients) is not in this deposit | Core: the six candidate survival proteins | CC0 |
+| [PXD012317](https://www.ebi.ac.uk/pride/archive/projects/PXD012317) | Cell-of-origin (COO) subtyping in FFPE, nanoLC-SWATH-MS | 8-protein COO signature ([Reinders et al., 2020](https://doi.org/10.1038/s41598-020-64212-z)) | CC0 |
+| [PXD004936](https://www.ebi.ac.uk/pride/archive/projects/PXD004936) | Metaboproteomics of Burkitt and DLBCL (cell lines, cryosections, FFPE) | Context and protein overlap ([Schwarzfischer et al., 2017](https://doi.org/10.1021/acs.jproteome.6b00164)) | EBI terms of use |
+
+The spectral library used in the pilot, the Pan-Human Library ([PXD000954](https://www.ebi.ac.uk/pride/archive/projects/PXD000954)), is also under the EBI terms of use.
+
+Licenses as shown in each PRIDE record on 2026-12-29. "EBI terms of use" refers to the [EMBL-EBI terms](https://www.ebi.ac.uk/about/terms-of-use): EMBL-EBI adds no restrictions of its own, but the data may still be subject to the rights of the data owners.
 
 Secondary candidates and details for each accession: [`data/metadata/accessions.tsv`](data/metadata/accessions.tsv).
 
@@ -85,4 +89,4 @@ dlbcl-dia-reanalysis/
 ## Author
 
 Sheila ([@shgutierrez](https://github.com/shgutierrez)) · independent researcher · bioinformatics applied to proteomics.
-Data reused under the CC0 license (PRIDE/ProteomeXchange); credit to the authors of the original studies.
+Data reused from PRIDE/ProteomeXchange under the license of each dataset ([see table](#data)); credit to the authors of the original studies.

@@ -34,13 +34,13 @@ These are therefore suggestive, underpowered signatures that have been published
 
 | Accession | What it is | Material | Relevance |
 |---|---|---|---|
-| **PXD014943** | 113 SWATH maps of DLBCL in FFPE, PCT-SWATH workflow; Swiss cohort (41 patients, follow-up up to 125 months) + Chinese cohort (52 patients, up to 100 months) | FFPE, lymph node / tissue | Core of the project. Source of the six candidate survival proteins |
+| **PXD014943** | 113 SWATH maps of DLBCL in FFPE, PCT-SWATH workflow; Swiss cohort (41 patients, follow-up up to 125 months). The Chinese cohort of the same study (52 patients, up to 100 months) is not in this deposit | FFPE, lymph node / tissue | Core of the project. Source of the six candidate survival proteins |
 | **PXD012317** | Cell-of-origin (COO) classification in FFPE by label-free nanoLC-SWATH-MS | FFPE, primary B cells | 8-protein signature derived from 780 proteins quantified in 42 training cases, with r = 0.873 between predicted and true GCB scores; validated in cohorts of 42 and 31 cases ([Reinders 2020](https://doi.org/10.1038/s41598-020-64212-z)) |
 | **PXD004936** | Metaboproteomics comparing Burkitt and DLBCL | Cell lines + cryosections + FFPE | 2315 proteins quantified by nanoLC-SWATH-MS in cultured cells and cryosections ([Schwarzfischer 2017](https://doi.org/10.1021/acs.jproteome.6b00164)) *(not read in full)* |
 
 Secondary candidates, to assess later: **PXD025756** (primary CLL), **PXD051795** (single-cell-type spatial proteomics in lymph node), **PXD036735** (plasma extracellular vesicle proteome in DLBCL).
 
-All are CC0 in PRIDE.
+All are CC0 in PRIDE, except **PXD004936**, which is under the [EBI terms of use](https://www.ebi.ac.uk/about/terms-of-use) (checked on 2026-12-29).
 
 ## Work plan
 
@@ -77,4 +77,4 @@ Consulted via abstract:
 
 - [Schwarzfischer 2017](https://doi.org/10.1021/acs.jproteome.6b00164) — *Comprehensive Metaboproteomics of Burkitt's and Diffuse Large B-Cell Lymphoma Cell Lines and Primary Tumor Tissues.* J Proteome Res 16(3):1105-1120. Source of PXD004936 *(not read in full)*
 
-Data: PRIDE / ProteomeXchange (EMBL-EBI), CC0 license. Literature survey via PubMed.
+Data: PRIDE / ProteomeXchange (EMBL-EBI), under the license of each dataset (see "The data"). Literature survey via PubMed.
