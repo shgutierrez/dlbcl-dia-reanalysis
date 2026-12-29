@@ -1,0 +1,2033 @@
+uniprot,gene,run1_50ppm_peptides,run2_0.05Th_peptides,found_in,functional_group
+P35579,MYH9,109,107,both,Signaling
+Q9Y490,TLN1,63,62,both,"Cytoskeleton, adhesion and matrix"
+Q14204,DYNC1H1,63,58,both,"Cytoskeleton, adhesion and matrix"
+P21333,FLNA,61,62,both,"Cytoskeleton, adhesion and matrix"
+Q15149,PLEC,49,43,both,"Cytoskeleton, adhesion and matrix"
+P02751,FN1,46,43,both,Immune defense and blood
+Q01082,SPTBN1,44,46,both,"Cytoskeleton, adhesion and matrix"
+P55072,VCP,44,44,both,Protein folding and degradation
+P08670,VIM,42,41,both,"Cytoskeleton, adhesion and matrix"
+P01024,C3,42,38,both,Immune defense and blood
+P11021,HSPA5,41,39,both,Protein folding and degradation
+P02671,FGA,39,40,both,Immune defense and blood
+P10809,HSPD1,39,38,both,Protein folding and degradation
+P46940,IQGAP1,39,38,both,Other or unclassified
+P49327,FASN,39,35,both,Metabolism and energy
+Q14764,MVP,37,36,both,RNA processing
+Q13813,SPTAN1,37,35,both,"Cytoskeleton, adhesion and matrix"
+P08133,ANXA6,36,36,both,Other or unclassified
+Q00610,CLTC,36,36,both,"Cytoskeleton, adhesion and matrix"
+O75369,FLNB,34,30,both,"Cytoskeleton, adhesion and matrix"
+P12111,COL6A3,34,27,both,"Cytoskeleton, adhesion and matrix"
+P14618,PKM,33,33,both,Translation and ribosome
+P38646,HSPA9,33,33,both,Protein folding and degradation
+P01023,A2M,33,30,both,Other or unclassified
+P13639,EEF2,33,30,both,Translation and ribosome
+P02675,FGB,32,33,both,Immune defense and blood
+P02768,ALB,32,32,both,Other or unclassified
+P11586,MTHFD1,32,31,both,Metabolism and energy
+P14625,HSP90B1,32,30,both,Protein folding and degradation
+P30101,PDIA3,31,31,both,Immune defense and blood
+P50990,CCT8,31,27,both,Protein folding and degradation
+P05164,MPO,30,30,both,Metabolism and energy
+P22314,UBA1,29,29,both,Protein folding and degradation
+O43707,ACTN4,29,28,both,"Cytoskeleton, adhesion and matrix"
+P04406,GAPDH,29,28,both,Translation and ribosome
+P06396,GSN,29,28,both,"Cytoskeleton, adhesion and matrix"
+P06733,ENO1,28,29,both,"Chromatin, DNA and transcription"
+P07237,P4HB,28,28,both,Protein folding and degradation
+Q14697,GANAB,28,28,both,Other or unclassified
+P18206,VCL,28,27,both,"Cytoskeleton, adhesion and matrix"
+P53396,ACLY,28,27,both,Metabolism and energy
+P42704,LRPPRC,28,25,both,RNA processing
+P12956,XRCC6,27,27,both,Immune defense and blood
+P20700,LMNB1,27,27,both,"Cytoskeleton, adhesion and matrix"
+P25705,ATP5A1,27,27,both,Metabolism and energy
+P02549,SPTA1,27,23,both,"Cytoskeleton, adhesion and matrix"
+P26038,MSN,26,28,both,"Cytoskeleton, adhesion and matrix"
+P02679,FGG,26,26,both,Immune defense and blood
+P13796,LCP1,26,25,both,"Cytoskeleton, adhesion and matrix"
+Q7KZF4,SND1,26,24,both,"Chromatin, DNA and transcription"
+P02788,LTF,25,26,both,Immune defense and blood
+P06576,ATP5B,25,26,both,Metabolism and energy
+P78371,CCT2,25,25,both,Protein folding and degradation
+P02647,APOA1,25,24,both,Metabolism and energy
+Q99798,ACO2,25,24,both,Metabolism and energy
+Q9Y4L1,HYOU1,25,22,both,Protein folding and degradation
+P52272,HNRNPM,24,25,both,RNA processing
+P28838,LAP3,24,24,both,Other or unclassified
+P40939,HADHA,24,24,both,Metabolism and energy
+P06727,APOA4,23,24,both,Transport and trafficking
+P78527,PRKDC,23,24,both,RNA processing
+P04075,ALDOA,23,23,both,Metabolism and energy
+P01009,SERPINA1,23,22,both,Immune defense and blood
+P12814,ACTN1,23,22,both,"Cytoskeleton, adhesion and matrix"
+P31939,ATIC,23,22,both,Metabolism and energy
+P19338,NCL,22,23,both,RNA processing
+P11142,HSPA8,22,22,both,RNA processing
+P19823,ITIH2,22,22,both,Other or unclassified
+Q15393,SF3B3,22,22,both,RNA processing
+P14868,DARS,22,21,both,Translation and ribosome
+P13667,PDIA4,22,20,both,Metabolism and energy
+P35527,KRT9,21,22,both,"Cytoskeleton, adhesion and matrix"
+Q16891,IMMT,21,22,both,Other or unclassified
+P04114,APOB,21,21,both,Metabolism and energy
+P29401,TKT,21,21,both,Metabolism and energy
+P00558,PGK1,21,20,both,Metabolism and energy
+P11215,ITGAM,21,20,both,Immune defense and blood
+Q9NYU2,UGGT1,21,20,both,Metabolism and energy
+P22626,HNRNPA2B1,20,23,both,RNA processing
+P04083,ANXA1,20,21,both,Immune defense and blood
+P23396,RPS3,20,20,both,Translation and ribosome
+P62805,HIST1H4A,20,20,both,"Chromatin, DNA and transcription"
+P07900,HSP90AA1,20,19,both,Protein folding and degradation
+P28331,NDUFS1,20,18,both,Metabolism and energy
+P53621,COPA,20,18,both,Transport and trafficking
+P04264,KRT1,19,20,both,"Cytoskeleton, adhesion and matrix"
+P30740,SERPINB1,19,20,both,Other or unclassified
+Q9UQE7,SMC3,19,19,both,"Chromatin, DNA and transcription"
+Q9Y230,RUVBL2,19,19,both,"Chromatin, DNA and transcription"
+P04040,CAT,19,18,both,Metabolism and energy
+P31948,STIP1,19,18,both,Other or unclassified
+P38606,ATP6V1A,19,18,both,Metabolism and energy
+P43304,GPD2,19,18,both,Metabolism and energy
+P55084,HADHB,19,18,both,Metabolism and energy
+Q00839,HNRNPU,19,15,both,RNA processing
+P04843,RPN1,18,18,both,Other or unclassified
+P06744,GPI,18,18,both,Metabolism and energy
+P08758,ANXA5,18,18,both,Immune defense and blood
+P16885,PLCG2,18,18,both,Signaling
+P42224,STAT1,18,18,both,Immune defense and blood
+P61978,HNRNPK,18,18,both,RNA processing
+Q13200,PSMD2,18,18,both,Protein folding and degradation
+Q96KP4,CNDP2,18,18,both,Other or unclassified
+P07814,EPRS,18,17,both,Translation and ribosome
+P09874,PARP1,18,17,both,Immune defense and blood
+P49588,AARS,18,17,both,Translation and ribosome
+P11277,SPTB,18,16,both,"Cytoskeleton, adhesion and matrix"
+Q01813,PFKP,18,16,both,Metabolism and energy
+P12268,IMPDH2,17,18,both,RNA processing
+P17987,TCP1,17,17,both,Protein folding and degradation
+P19367,HK1,17,17,both,Immune defense and blood
+P27708,CAD,17,17,both,Metabolism and energy
+Q16531,DDB1,17,17,both,Protein folding and degradation
+P46459,NSF,17,16,both,Transport and trafficking
+P49368,CCT3,17,16,both,Protein folding and degradation
+Q01518,CAP1,17,16,both,"Cytoskeleton, adhesion and matrix"
+P61247,RPS3A,17,15,both,Translation and ribosome
+P00338,LDHA,17,14,both,Metabolism and energy
+P48643,CCT5,17,13,both,Protein folding and degradation
+P00450,CP,16,17,both,Metabolism and energy
+P35232,PHB,16,17,both,Other or unclassified
+P49411,TUFM,16,17,both,Translation and ribosome
+O75083,WDR1,16,16,both,"Cytoskeleton, adhesion and matrix"
+P00505,GOT2,16,16,both,Metabolism and energy
+P12429,ANXA3,16,16,both,Other or unclassified
+P33993,MCM7,16,16,both,"Chromatin, DNA and transcription"
+Q99623,PHB2,16,16,both,"Chromatin, DNA and transcription"
+O75955,FLOT1,16,15,both,Other or unclassified
+P23381,WARS,16,15,both,Translation and ribosome
+Q14974,KPNB1,16,15,both,Transport and trafficking
+Q08211,DHX9,16,14,both,Translation and ribosome
+Q14152,EIF3A,16,14,both,Translation and ribosome
+O75643,SNRNP200,16,13,both,RNA processing
+Q14254,FLOT2,16,13,both,"Cytoskeleton, adhesion and matrix"
+Q13423,NNT,15,16,both,Other or unclassified
+P08575,PTPRC,15,15,both,Signaling
+P18124,RPL7,15,15,both,Translation and ribosome
+P29350,PTPN6,15,15,both,Signaling
+P36871,PGM1,15,15,both,Metabolism and energy
+P43490,NAMPT,15,15,both,Metabolism and energy
+P07195,LDHB,15,14,both,Metabolism and energy
+P21796,VDAC1,15,14,both,Transport and trafficking
+P25205,MCM3,15,14,both,"Chromatin, DNA and transcription"
+P62258,YWHAE,15,14,both,Other or unclassified
+O43242,PSMD3,15,13,both,Protein folding and degradation
+P47897,QARS,15,10,both,Translation and ribosome
+P54577,YARS,15,9,both,Translation and ribosome
+Q9NZM1,MYOF,14,16,both,Other or unclassified
+P12270,TPR,14,15,both,RNA processing
+P23246,SFPQ,14,15,both,RNA processing
+P14136,GFAP,14,14,both,"Cytoskeleton, adhesion and matrix"
+P51659,HSD17B4,14,14,both,Metabolism and energy
+Q03252,LMNB2,14,14,both,"Cytoskeleton, adhesion and matrix"
+Q9H4M9,EHD1,14,14,both,Transport and trafficking
+P17980,PSMC3,14,13,both,Protein folding and degradation
+P31146,CORO1A,14,13,both,"Cytoskeleton, adhesion and matrix"
+P31930,UQCRC1,14,13,both,Metabolism and energy
+P40926,MDH2,14,13,both,Metabolism and energy
+P50395,GDI2,14,13,both,Signaling
+P05023,ATP1A1,14,12,both,Transport and trafficking
+P26640,VARS,14,12,both,Translation and ribosome
+Q07065,CKAP4,14,12,both,"Cytoskeleton, adhesion and matrix"
+Q15029,EFTUD2,13,16,both,RNA processing
+Q99832,CCT7,13,15,both,Protein folding and degradation
+B0I1T2,MYO1G,13,14,both,Immune defense and blood
+P00915,CA1,13,14,both,Metabolism and energy
+P27824,CANX,13,14,both,Protein folding and degradation
+Q9Y265,RUVBL1,13,14,both,"Chromatin, DNA and transcription"
+P02649,APOE,13,13,both,Metabolism and energy
+P14866,HNRNPL,13,13,both,RNA processing
+P35998,PSMC2,13,13,both,Protein folding and degradation
+Q06830,PRDX1,13,13,both,Metabolism and energy
+Q13263,TRIM28,13,13,both,Protein folding and degradation
+Q14624,ITIH4,13,13,both,Immune defense and blood
+Q16555,DPYSL2,13,13,both,"Cytoskeleton, adhesion and matrix"
+Q16851,UGP2,13,13,both,Metabolism and energy
+Q1KMD3,HNRNPUL2,13,13,both,Other or unclassified
+Q8TEM1,NUP210,13,13,both,RNA processing
+O43143,DHX15,13,12,both,RNA processing
+P11413,G6PD,13,12,both,Metabolism and energy
+P13010,XRCC5,13,12,both,RNA processing
+P19971,TYMP,13,12,both,Metabolism and energy
+P41250,GARS,13,12,both,Translation and ribosome
+P50991,CCT4,13,12,both,Protein folding and degradation
+P52566,ARHGDIB,13,12,both,Signaling
+P60174,TPI1,13,12,both,Metabolism and energy
+P61158,ACTR3,13,12,both,"Cytoskeleton, adhesion and matrix"
+Q9NY33,DPP3,13,12,both,Other or unclassified
+O00231,PSMD11,13,11,both,Protein folding and degradation
+P19827,ITIH1,13,11,both,Other or unclassified
+P34932,HSPA4,13,11,both,Other or unclassified
+P37802,TAGLN2,13,11,both,Other or unclassified
+Q8WUM4,PDCD6IP,13,11,both,"Cytoskeleton, adhesion and matrix"
+Q9Y3I0,RTCB,13,11,both,RNA processing
+Q6P2Q9,PRPF8,12,16,both,RNA processing
+P34897,SHMT2,12,13,both,Metabolism and energy
+P07737,PFN1,12,12,both,"Cytoskeleton, adhesion and matrix"
+P26639,TARS,12,12,both,Translation and ribosome
+P33992,MCM5,12,12,both,"Chromatin, DNA and transcription"
+P36957,DLST,12,12,both,Metabolism and energy
+P48735,IDH2,12,12,both,Metabolism and energy
+P50453,SERPINB9,12,12,both,Other or unclassified
+Q06323,PSME1,12,12,both,Protein folding and degradation
+Q92616,GCN1L1,12,12,both,Translation and ribosome
+Q92841,DDX17,12,12,both,RNA processing
+Q9UQ80,PA2G4,12,12,both,Translation and ribosome
+O15067,PFAS,12,11,both,Metabolism and energy
+P02730,SLC4A1,12,11,both,Transport and trafficking
+P11310,ACADM,12,11,both,Metabolism and energy
+P26641,EEF1G,12,11,both,Translation and ribosome
+P30041,PRDX6,12,11,both,Metabolism and energy
+P46781,RPS9,12,11,both,Translation and ribosome
+P50552,VASP,12,11,both,"Cytoskeleton, adhesion and matrix"
+P50995,ANXA11,12,11,both,"Cytoskeleton, adhesion and matrix"
+P69905,HBA1,12,11,both,Immune defense and blood
+Q15233,NONO,12,11,both,RNA processing
+P08311,CTSG,12,10,both,Other or unclassified
+P33991,MCM4,12,10,both,"Chromatin, DNA and transcription"
+P38117,ETFB,12,10,both,Metabolism and energy
+O00429,DNM1L,12,8,both,Signaling
+P07196,NEFL,11,12,both,"Cytoskeleton, adhesion and matrix"
+P13645,KRT10,11,12,both,"Cytoskeleton, adhesion and matrix"
+P22695,UQCRC2,11,12,both,Metabolism and energy
+P49736,MCM2,11,12,both,"Chromatin, DNA and transcription"
+Q86VP6,CAND1,11,12,both,Protein folding and degradation
+O60506,SYNCRIP,11,11,both,Translation and ribosome
+P09960,LTA4H,11,11,both,Metabolism and energy
+P23284,PPIB,11,11,both,Metabolism and energy
+P23526,AHCY,11,11,both,Metabolism and energy
+P32119,PRDX2,11,11,both,Metabolism and energy
+P35606,COPB2,11,11,both,Transport and trafficking
+P48444,ARCN1,11,11,both,Transport and trafficking
+P60842,EIF4A1,11,11,both,Translation and ribosome
+P61160,ACTR2,11,11,both,"Cytoskeleton, adhesion and matrix"
+P62424,RPL7A,11,11,both,Translation and ribosome
+Q12906,ILF3,11,11,both,RNA processing
+Q15084,PDIA6,11,11,both,Protein folding and degradation
+O15144,ARPC2,11,10,both,"Cytoskeleton, adhesion and matrix"
+O75165,DNAJC13,11,10,both,Protein folding and degradation
+P02787,TF,11,10,both,Transport and trafficking
+P06748,NPM1,11,10,both,RNA processing
+P08195,SLC3A2,11,10,both,Signaling
+P09525,ANXA4,11,10,both,Other or unclassified
+P16157,ANK1,11,10,both,"Cytoskeleton, adhesion and matrix"
+P22234,PAICS,11,10,both,Metabolism and energy
+P25786,PSMA1,11,10,both,Protein folding and degradation
+P36776,LONP1,11,10,both,Protein folding and degradation
+P52209,PGD,11,10,both,Metabolism and energy
+P55786,NPEPPS,11,10,both,Other or unclassified
+Q02218,OGDH,11,10,both,Metabolism and energy
+Q15008,PSMD6,11,10,both,Protein folding and degradation
+Q86UX7,FERMT3,11,10,both,"Cytoskeleton, adhesion and matrix"
+Q9UHD8,SEPT9,11,10,both,Signaling
+P14314,PRKCSH,11,9,both,Other or unclassified
+P38919,EIF4A3,11,9,both,Translation and ribosome
+Q7Z6Z7,HUWE1,11,9,both,Protein folding and degradation
+Q8N163,KIAA1967,11,9,both,RNA processing
+Q9UJZ1,STOML2,11,9,both,"Cytoskeleton, adhesion and matrix"
+Q14980,NUMA1,11,8,both,"Cytoskeleton, adhesion and matrix"
+P53618,COPB1,11,7,both,Transport and trafficking
+P15311,EZR,10,12,both,"Cytoskeleton, adhesion and matrix"
+O43390,HNRNPR,10,11,both,RNA processing
+P27797,CALR,10,11,both,Protein folding and degradation
+P62906,RPL10A,10,11,both,Translation and ribosome
+Q16822,PCK2,10,11,both,Signaling
+Q9HCC0,MCCC2,10,11,both,Metabolism and energy
+O00303,EIF3F,10,10,both,Translation and ribosome
+O75390,CS,10,10,both,Metabolism and energy
+O75489,NDUFS3,10,10,both,Metabolism and energy
+O75874,IDH1,10,10,both,Metabolism and energy
+P00488,F13A1,10,10,both,Immune defense and blood
+P02743,APCS,10,10,both,Other or unclassified
+P02774,GC,10,10,both,"Cytoskeleton, adhesion and matrix"
+P04004,VTN,10,10,both,"Cytoskeleton, adhesion and matrix"
+P05109,S100A8,10,10,both,Immune defense and blood
+P06702,S100A9,10,10,both,Immune defense and blood
+P08238,HSP90AB1,10,10,both,Protein folding and degradation
+P09972,ALDOC,10,10,both,Metabolism and energy
+P10909,CLU,10,10,both,Protein folding and degradation
+P36578,RPL4,10,10,both,Translation and ribosome
+P40121,CAPG,10,10,both,"Cytoskeleton, adhesion and matrix"
+P46777,RPL5,10,10,both,Translation and ribosome
+P48047,ATP5O,10,10,both,Metabolism and energy
+P49257,LMAN1,10,10,both,Transport and trafficking
+P54886,ALDH18A1,10,10,both,Metabolism and energy
+P63104,YWHAZ,10,10,both,Other or unclassified
+Q13045,FLII,10,10,both,"Chromatin, DNA and transcription"
+Q14566,MCM6,10,10,both,"Chromatin, DNA and transcription"
+Q16698,DECR1,10,10,both,Metabolism and energy
+Q96HE7,ERO1L,10,10,both,Metabolism and energy
+Q99460,PSMD1,10,10,both,Protein folding and degradation
+Q9P258,RCC2,10,10,both,Signaling
+O43175,PHGDH,10,9,both,Metabolism and energy
+O60610,DIAPH1,10,9,both,"Cytoskeleton, adhesion and matrix"
+O75533,SF3B1,10,9,both,RNA processing
+P01031,C5,10,9,both,Immune defense and blood
+P04196,HRG,10,9,both,Immune defense and blood
+P04844,RPN2,10,9,both,Other or unclassified
+P07355,ANXA2,10,9,both,RNA processing
+P26373,RPL13,10,9,both,Translation and ribosome
+P37837,TALDO1,10,9,both,Metabolism and energy
+P40227,CCT6A,10,9,both,Protein folding and degradation
+P42765,ACAA2,10,9,both,Metabolism and energy
+Q04637,EIF4G1,10,9,both,Translation and ribosome
+Q12931,TRAP1,10,9,both,Protein folding and degradation
+Q15181,PPA1,10,9,both,Other or unclassified
+Q15717,ELAVL1,10,9,both,RNA processing
+Q92598,HSPH1,10,9,both,Other or unclassified
+Q92945,KHSRP,10,9,both,RNA processing
+P14550,AKR1A1,10,8,both,Metabolism and energy
+P24752,ACAT1,10,8,both,Metabolism and energy
+P35908,KRT2,10,8,both,"Cytoskeleton, adhesion and matrix"
+P62333,PSMC6,10,8,both,Protein folding and degradation
+Q00341,HDLBP,10,8,both,RNA processing
+Q9Y2W1,THRAP3,10,8,both,RNA processing
+Q9Y6N5,SQRDL,10,8,both,Metabolism and energy
+P30153,PPP2R1A,10,7,both,Other or unclassified
+P55809,OXCT1,10,7,both,Metabolism and energy
+Q92888,ARHGEF1,10,6,both,Signaling
+Q14683,SMC1A,9,12,both,"Chromatin, DNA and transcription"
+P29144,TPP2,9,11,both,Other or unclassified
+P45974,USP5,9,11,both,Protein folding and degradation
+P20073,ANXA7,9,10,both,Other or unclassified
+P23528,CFL1,9,10,both,"Cytoskeleton, adhesion and matrix"
+P55884,EIF3B,9,10,both,Translation and ribosome
+P62269,RPS18,9,10,both,Translation and ribosome
+P63244,GNB2L1,9,10,both,Translation and ribosome
+Q02878,RPL6,9,10,both,Translation and ribosome
+Q15046,KARS,9,10,both,Translation and ribosome
+P02545,LMNA,9,9,both,"Cytoskeleton, adhesion and matrix"
+P05107,ITGB2,9,9,both,Signaling
+P09651,HNRNPA1,9,9,both,RNA processing
+P14780,MMP9,9,9,both,"Cytoskeleton, adhesion and matrix"
+P22102,GART,9,9,both,Metabolism and energy
+P30040,ERP29,9,9,both,Other or unclassified
+P33176,KIF5B,9,9,both,"Cytoskeleton, adhesion and matrix"
+P39023,RPL3,9,9,both,Translation and ribosome
+P61604,HSPE1,9,9,both,Protein folding and degradation
+P62195,PSMC5,9,9,both,Protein folding and degradation
+Q09666,AHNAK,9,9,both,Other or unclassified
+Q16181,SEPT7,9,9,both,Signaling
+Q9UL46,PSME2,9,9,both,Protein folding and degradation
+P01011,SERPINA3,9,8,both,Immune defense and blood
+P02766,TTR,9,8,both,Transport and trafficking
+P04792,HSPB1,9,8,both,Protein folding and degradation
+P39748,FEN1,9,8,both,"Chromatin, DNA and transcription"
+P43243,MATR3,9,8,both,RNA processing
+P49748,ACADVL,9,8,both,Metabolism and energy
+P49821,NDUFV1,9,8,both,Metabolism and energy
+P53004,BLVRA,9,8,both,Metabolism and energy
+P62081,RPS7,9,8,both,Translation and ribosome
+P62826,RAN,9,8,both,Signaling
+Q9HDC9,APMAP,9,8,both,Other or unclassified
+O95479,H6PD,9,7,both,Metabolism and energy
+P08107,HSPA1A,9,7,both,Other or unclassified
+P17844,DDX5,9,7,both,RNA processing
+Q92974,ARHGEF2,9,7,both,Immune defense and blood
+Q9UNM6,PSMD13,9,7,both,Protein folding and degradation
+O95466,FMNL1,9,6,both,Other or unclassified
+O95831,AIFM1,8,9,both,"Chromatin, DNA and transcription"
+P10515,DLAT,8,9,both,Metabolism and energy
+P16401,HIST1H1B,8,9,both,"Chromatin, DNA and transcription"
+P23368,ME2,8,9,both,Metabolism and energy
+P41240,CSK,8,9,both,Immune defense and blood
+P61981,YWHAG,8,9,both,Other or unclassified
+Q04917,YWHAH,8,9,both,Other or unclassified
+Q92878,RAD50,8,9,both,"Chromatin, DNA and transcription"
+O00232,PSMD12,8,8,both,Protein folding and degradation
+O00299,CLIC1,8,8,both,Metabolism and energy
+P00918,CA2,8,8,both,Metabolism and energy
+P05362,ICAM1,8,8,both,Immune defense and blood
+P07437,TUBB,8,8,both,Signaling
+P08865,RPSA,8,8,both,Translation and ribosome
+P09622,DLD,8,8,both,Metabolism and energy
+P21281,ATP6V1B2,8,8,both,Metabolism and energy
+P24539,ATP5F1,8,8,both,Metabolism and energy
+P27105,STOM,8,8,both,"Cytoskeleton, adhesion and matrix"
+P30044,PRDX5,8,8,both,Metabolism and energy
+P30626,SRI,8,8,both,Other or unclassified
+P54920,NAPA,8,8,both,Transport and trafficking
+P59998,ARPC4,8,8,both,"Cytoskeleton, adhesion and matrix"
+P60660,MYL6,8,8,both,"Cytoskeleton, adhesion and matrix"
+P62241,RPS8,8,8,both,Translation and ribosome
+Q99714,HSD17B10,8,8,both,RNA processing
+Q99829,CPNE1,8,8,both,"Chromatin, DNA and transcription"
+O00154,ACOT7,8,7,both,Metabolism and energy
+O95347,SMC2,8,7,both,Other or unclassified
+P02748,C9,8,7,both,Immune defense and blood
+P36542,ATP5C1,8,7,both,Metabolism and energy
+P40763,STAT3,8,7,both,"Chromatin, DNA and transcription"
+P45880,VDAC2,8,7,both,Transport and trafficking
+P52597,HNRNPF,8,7,both,RNA processing
+P54136,RARS,8,7,both,Translation and ribosome
+P62917,RPL8,8,7,both,Translation and ribosome
+P62993,GRB2,8,7,both,Other or unclassified
+Q07955,SRSF1,8,7,both,RNA processing
+Q13283,G3BP1,8,7,both,RNA processing
+Q14019,COTL1,8,7,both,Protein folding and degradation
+Q6P179,ERAP2,8,7,both,Immune defense and blood
+Q9H223,EHD4,8,7,both,Other or unclassified
+P00491,PNP,8,6,both,Metabolism and energy
+P05198,EIF2S1,8,6,both,Translation and ribosome
+P09543,CNP,8,6,both,RNA processing
+P36955,SERPINF1,8,6,both,Other or unclassified
+P41252,IARS,8,6,both,Translation and ribosome
+P54819,AK2,8,6,both,Metabolism and energy
+P62191,PSMC1,8,6,both,Protein folding and degradation
+P98160,HSPG2,8,6,both,Immune defense and blood
+Q15019,SEPT2,8,6,both,Signaling
+Q96QK1,VPS35,8,6,both,Transport and trafficking
+P11387,TOP1,8,5,both,"Chromatin, DNA and transcription"
+Q9Y678,COPG1,8,5,both,Transport and trafficking
+P06737,PYGL,8,4,both,Metabolism and energy
+O43684,BUB3,7,8,both,Other or unclassified
+P05155,SERPING1,7,8,both,Immune defense and blood
+P05455,SSB,7,8,both,RNA processing
+P08514,ITGA2B,7,8,both,Signaling
+P15144,ANPEP,7,8,both,Signaling
+P51991,HNRNPA3,7,8,both,RNA processing
+P62753,RPS6,7,8,both,Translation and ribosome
+P80723,BASP1,7,8,both,Other or unclassified
+Q08257,CRYZ,7,8,both,RNA processing
+Q9H9B4,SFXN1,7,8,both,Metabolism and energy
+O15143,ARPC1B,7,7,both,"Cytoskeleton, adhesion and matrix"
+O95336,PGLS,7,7,both,Other or unclassified
+P02786,TFRC,7,7,both,Signaling
+P04179,SOD2,7,7,both,Metabolism and energy
+P08697,SERPINF2,7,7,both,Immune defense and blood
+P11177,PDHB,7,7,both,Metabolism and energy
+P11717,IGF2R,7,7,both,Signaling
+P13804,ETFA,7,7,both,Metabolism and energy
+P17213,BPI,7,7,both,Immune defense and blood
+P17858,PFKL,7,7,both,Metabolism and energy
+P18031,PTPN1,7,7,both,Signaling
+P20701,ITGAL,7,7,both,Signaling
+P20702,ITGAX,7,7,both,Signaling
+P21980,TGM2,7,7,both,Signaling
+P25787,PSMA2,7,7,both,Protein folding and degradation
+P25788,PSMA3,7,7,both,Protein folding and degradation
+P29692,EEF1D,7,7,both,Translation and ribosome
+P30084,ECHS1,7,7,both,Metabolism and energy
+P31040,SDHA,7,7,both,Metabolism and energy
+P31150,GDI1,7,7,both,Signaling
+P31153,MAT2A,7,7,both,Metabolism and energy
+P39656,DDOST,7,7,both,Other or unclassified
+P52565,ARHGDIA,7,7,both,Signaling
+P61106,RAB14,7,7,both,Signaling
+P61313,RPL15,7,7,both,Translation and ribosome
+P62937,PPIA,7,7,both,Metabolism and energy
+P67936,TPM4,7,7,both,"Cytoskeleton, adhesion and matrix"
+P68871,HBB,7,7,both,Immune defense and blood
+Q04837,SSBP1,7,7,both,"Chromatin, DNA and transcription"
+Q13011,ECH1,7,7,both,Metabolism and energy
+Q13151,HNRNPA0,7,7,both,RNA processing
+Q16836,HADH,7,7,both,Metabolism and energy
+Q9BWD1,ACAT2,7,7,both,Metabolism and energy
+Q9UMS4,PRPF19,7,7,both,RNA processing
+O14818,PSMA7,7,6,both,Protein folding and degradation
+O15372,EIF3H,7,6,both,Translation and ribosome
+O60763,USO1,7,6,both,Transport and trafficking
+O95834,EML2,7,6,both,"Cytoskeleton, adhesion and matrix"
+P00390,GSR,7,6,both,Metabolism and energy
+P02042,HBD,7,6,both,Immune defense and blood
+P05091,ALDH2,7,6,both,Metabolism and energy
+P07954,FH,7,6,both,"Chromatin, DNA and transcription"
+P08621,SNRNP70,7,6,both,RNA processing
+P12004,PCNA,7,6,both,"Chromatin, DNA and transcription"
+P12109,COL6A1,7,6,both,"Cytoskeleton, adhesion and matrix"
+P13073,COX4I1,7,6,both,Other or unclassified
+P26599,PTBP1,7,6,both,RNA processing
+P27694,RPA1,7,6,both,"Chromatin, DNA and transcription"
+P40925,MDH1,7,6,both,Metabolism and energy
+P60228,EIF3E,7,6,both,Translation and ribosome
+P62249,RPS16,7,6,both,Translation and ribosome
+P62263,RPS14,7,6,both,Translation and ribosome
+P62277,RPS13,7,6,both,Translation and ribosome
+P62995,TRA2B,7,6,both,RNA processing
+Q00325,SLC25A3,7,6,both,Transport and trafficking
+Q13347,EIF3I,7,6,both,Translation and ribosome
+Q14103,HNRNPD,7,6,both,RNA processing
+Q15582,TGFBI,7,6,both,"Cytoskeleton, adhesion and matrix"
+Q15833,STXBP2,7,6,both,Transport and trafficking
+Q3LXA3,DAK,7,6,both,Metabolism and energy
+Q92499,DDX1,7,6,both,RNA processing
+Q9BT78,COPS4,7,6,both,Other or unclassified
+Q9Y3Z3,SAMHD1,7,6,both,Immune defense and blood
+O75131,CPNE3,7,5,both,Other or unclassified
+O94925,GLS,7,5,both,Other or unclassified
+O94979,SEC31A,7,5,both,Transport and trafficking
+P07384,CAPN1,7,5,both,Other or unclassified
+P07996,THBS1,7,5,both,Immune defense and blood
+P28066,PSMA5,7,5,both,Protein folding and degradation
+P50213,IDH3A,7,5,both,Metabolism and energy
+Q04446,GBE1,7,5,both,Metabolism and energy
+Q6ZS81,WDFY4,7,5,both,Other or unclassified
+Q96RP9,GFM1,7,5,both,Translation and ribosome
+Q9Y3F4,STRAP,7,5,both,RNA processing
+Q9Y5B9,SUPT16H,7,5,both,"Chromatin, DNA and transcription"
+P17174,GOT1,7,4,both,Metabolism and energy
+A0AVT1,UBA6,6,7,both,Protein folding and degradation
+P00367,GLUD1,6,7,both,Signaling
+P30048,PRDX3,6,7,both,Metabolism and energy
+P53992,SEC24C,6,7,both,Transport and trafficking
+Q12905,ILF2,6,7,both,"Chromatin, DNA and transcription"
+Q14005,IL16,6,7,both,"Chromatin, DNA and transcription"
+Q15691,MAPRE1,6,7,both,"Cytoskeleton, adhesion and matrix"
+Q63HN8,RNF213,6,7,both,Protein folding and degradation
+Q9UJU6,DBNL,6,7,both,Immune defense and blood
+O14579,COPE,6,6,both,Transport and trafficking
+O15400,STX7,6,6,both,Other or unclassified
+O94874,UFL1,6,6,both,Protein folding and degradation
+P01834,IGKC,6,6,both,Immune defense and blood
+P01903,HLA-DRA,6,6,both,Immune defense and blood
+P02794,FTH1,6,6,both,Metabolism and energy
+P08567,PLEK,6,6,both,Other or unclassified
+P09382,LGALS1,6,6,both,"Cytoskeleton, adhesion and matrix"
+P11172,UMPS,6,6,both,Metabolism and energy
+P13674,P4HA1,6,6,both,Metabolism and energy
+P16615,ATP2A2,6,6,both,Transport and trafficking
+P18583,SON,6,6,both,RNA processing
+P18669,PGAM1,6,6,both,Metabolism and energy
+P20591,MX1,6,6,both,Immune defense and blood
+P20618,PSMB1,6,6,both,Protein folding and degradation
+P30043,BLVRB,6,6,both,Metabolism and energy
+P30086,PEBP1,6,6,both,Other or unclassified
+P31942,HNRNPH3,6,6,both,RNA processing
+P32969,RPL9,6,6,both,Translation and ribosome
+P47756,CAPZB,6,6,both,"Cytoskeleton, adhesion and matrix"
+P49189,ALDH9A1,6,6,both,Metabolism and energy
+P50454,SERPINH1,6,6,both,Protein folding and degradation
+P50570,DNM2,6,6,both,Signaling
+P53999,SUB1,6,6,both,"Chromatin, DNA and transcription"
+P60900,PSMA6,6,6,both,Protein folding and degradation
+P62158,CALM1,6,6,both,Other or unclassified
+P62829,RPL23,6,6,both,Translation and ribosome
+Q07020,RPL18,6,6,both,Translation and ribosome
+Q10567,AP1B1,6,6,both,Transport and trafficking
+Q15366,PCBP2,6,6,both,RNA processing
+Q15435,PPP1R7,6,6,both,Other or unclassified
+Q16352,INA,6,6,both,"Cytoskeleton, adhesion and matrix"
+Q16543,CDC37,6,6,both,Protein folding and degradation
+Q16795,NDUFA9,6,6,both,Metabolism and energy
+Q8WVM8,SCFD1,6,6,both,Transport and trafficking
+Q8WXF1,PSPC1,6,6,both,RNA processing
+Q8WYJ6,SEPT1,6,6,both,Signaling
+Q92542,NCSTN,6,6,both,Other or unclassified
+Q92835,INPP5D,6,6,both,Immune defense and blood
+Q92900,UPF1,6,6,both,RNA processing
+Q96FW1,OTUB1,6,6,both,Protein folding and degradation
+Q9BPW8,NIPSNAP1,6,6,both,Other or unclassified
+Q9NSD9,FARSB,6,6,both,Translation and ribosome
+Q9NX63,CHCHD3,6,6,both,"Chromatin, DNA and transcription"
+Q9NYL9,TMOD3,6,6,both,"Cytoskeleton, adhesion and matrix"
+Q9ULV4,CORO1C,6,6,both,"Cytoskeleton, adhesion and matrix"
+Q9UQ35,SRRM2,6,6,both,RNA processing
+Q9Y262,EIF3L,6,6,both,Translation and ribosome
+Q9Y295,DRG1,6,6,both,Signaling
+O00567,NOP56,6,5,both,RNA processing
+O15145,ARPC3,6,5,both,"Cytoskeleton, adhesion and matrix"
+O15371,EIF3D,6,5,both,Translation and ribosome
+O43396,TXNL1,6,5,both,Protein folding and degradation
+O75367,H2AFY,6,5,both,"Chromatin, DNA and transcription"
+O95782,AP2A1,6,5,both,Transport and trafficking
+P00492,HPRT1,6,5,both,Metabolism and energy
+P16152,CBR1,6,5,both,Metabolism and energy
+P17931,LGALS3,6,5,both,RNA processing
+P19838,NFKB1,6,5,both,"Chromatin, DNA and transcription"
+P26196,DDX6,6,5,both,RNA processing
+P30038,ALDH4A1,6,5,both,Metabolism and energy
+P30520,ADSS,6,5,both,Signaling
+P31946,YWHAB,6,5,both,Other or unclassified
+P36551,CPOX,6,5,both,Metabolism and energy
+P49721,PSMB2,6,5,both,Protein folding and degradation
+P51149,RAB7A,6,5,both,Signaling
+P55060,CSE1L,6,5,both,Transport and trafficking
+P55265,ADAR,6,5,both,RNA processing
+P62495,ETF1,6,5,both,Translation and ribosome
+Q00653,NFKB2,6,5,both,"Chromatin, DNA and transcription"
+Q03518,TAP1,6,5,both,Immune defense and blood
+Q08J23,NSUN2,6,5,both,RNA processing
+Q14498,RBM39,6,5,both,RNA processing
+Q16610,ECM1,6,5,both,"Cytoskeleton, adhesion and matrix"
+Q53EL6,PDCD4,6,5,both,RNA processing
+Q8N1F7,NUP93,6,5,both,RNA processing
+Q92522,H1FX,6,5,both,"Chromatin, DNA and transcription"
+Q96PK6,RBM14,6,5,both,RNA processing
+Q9H4A4,RNPEP,6,5,both,Other or unclassified
+Q9NZ08,ERAP1,6,5,both,Immune defense and blood
+Q9UKM9,RALY,6,5,both,RNA processing
+Q9Y6G9,DYNC1LI1,6,5,both,"Cytoskeleton, adhesion and matrix"
+P05556,ITGB1,6,4,both,Signaling
+P13798,APEH,6,4,both,Other or unclassified
+Q02790,FKBP4,6,4,both,Protein folding and degradation
+Q05655,PRKCD,6,4,both,Signaling
+Q08945,SSRP1,6,4,both,"Chromatin, DNA and transcription"
+Q93084,ATP2A3,6,4,both,Transport and trafficking
+Q96RU3,FNBP1,6,4,both,"Cytoskeleton, adhesion and matrix"
+Q6PKG0,LARP1,6,3,both,Translation and ribosome
+O75694,NUP155,5,6,both,RNA processing
+O95433,AHSA1,5,6,both,Protein folding and degradation
+O95816,BAG2,5,6,both,Protein folding and degradation
+P01008,SERPINC1,5,6,both,Immune defense and blood
+P07910,HNRNPC,5,6,both,RNA processing
+P48960,CD97,5,6,both,Signaling
+P61011,SRP54,5,6,both,RNA processing
+P61421,ATP6V0D1,5,6,both,Metabolism and energy
+P78344,EIF4G2,5,6,both,Translation and ribosome
+P78347,GTF2I,5,6,both,"Chromatin, DNA and transcription"
+Q01105,SET,5,6,both,Protein folding and degradation
+Q13148,TARDBP,5,6,both,RNA processing
+Q15437,SEC23B,5,6,both,Transport and trafficking
+Q6NUK1,SLC25A24,5,6,both,Transport and trafficking
+Q92608,DOCK2,5,6,both,Signaling
+Q96RQ9,IL4I1,5,6,both,Immune defense and blood
+Q9BSJ8,ESYT1,5,6,both,Transport and trafficking
+Q9BTV4,TMEM43,5,6,both,Immune defense and blood
+Q9H0A0,NAT10,5,6,both,RNA processing
+O00116,AGPS,5,5,both,Metabolism and energy
+O00160,MYO1F,5,5,both,"Cytoskeleton, adhesion and matrix"
+O43633,CHMP2A,5,5,both,Transport and trafficking
+O96000,NDUFB10,5,5,both,Metabolism and energy
+P00387,CYB5R3,5,5,both,Metabolism and energy
+P00738,HP,5,5,both,Immune defense and blood
+P00747,PLG,5,5,both,Immune defense and blood
+P04217,A1BG,5,5,both,Immune defense and blood
+P04899,GNAI2,5,5,both,Signaling
+P06753,TPM3,5,5,both,"Cytoskeleton, adhesion and matrix"
+P08237,PFKM,5,5,both,Metabolism and energy
+P08559,PDHA1,5,5,both,Metabolism and energy
+P09211,GSTP1,5,5,both,Metabolism and energy
+P09871,C1S,5,5,both,Immune defense and blood
+P11279,LAMP1,5,5,both,Signaling
+P12081,HARS,5,5,both,Translation and ribosome
+P12277,CKB,5,5,both,Metabolism and energy
+P14324,FDPS,5,5,both,Metabolism and energy
+P15880,RPS2,5,5,both,Translation and ribosome
+P17812,CTPS1,5,5,both,Immune defense and blood
+P19878,NCF2,5,5,both,Other or unclassified
+P22061,PCMT1,5,5,both,Metabolism and energy
+P26368,U2AF2,5,5,both,RNA processing
+P27695,APEX1,5,5,both,RNA processing
+P28062,PSMB8,5,5,both,Protein folding and degradation
+P29590,PML,5,5,both,Immune defense and blood
+P30566,ADSL,5,5,both,Metabolism and energy
+P31943,HNRNPH1,5,5,both,RNA processing
+P36543,ATP6V1E1,5,5,both,Metabolism and energy
+P46109,CRKL,5,5,both,Other or unclassified
+P46779,RPL28,5,5,both,Translation and ribosome
+P49321,NASP,5,5,both,"Chromatin, DNA and transcription"
+P51665,PSMD7,5,5,both,Protein folding and degradation
+P52790,HK3,5,5,both,Metabolism and energy
+P52907,CAPZA1,5,5,both,"Cytoskeleton, adhesion and matrix"
+P61289,PSME3,5,5,both,Protein folding and degradation
+P62244,RPS15A,5,5,both,Translation and ribosome
+P78417,GSTO1,5,5,both,Metabolism and energy
+P80511,S100A12,5,5,both,Immune defense and blood
+Q02880,TOP2B,5,5,both,"Chromatin, DNA and transcription"
+Q07021,C1QBP,5,5,both,RNA processing
+Q13185,CBX3,5,5,both,"Chromatin, DNA and transcription"
+Q13418,ILK,5,5,both,"Cytoskeleton, adhesion and matrix"
+Q13596,SNX1,5,5,both,Transport and trafficking
+Q15080,NCF4,5,5,both,Other or unclassified
+Q15365,PCBP1,5,5,both,RNA processing
+Q16512,PKN1,5,5,both,"Chromatin, DNA and transcription"
+Q16658,FSCN1,5,5,both,"Cytoskeleton, adhesion and matrix"
+Q5T1M5,FKBP15,5,5,both,"Cytoskeleton, adhesion and matrix"
+Q8NBJ5,COLGALT1,5,5,both,Metabolism and energy
+Q96C19,EFHD2,5,5,both,Other or unclassified
+Q99733,NAP1L4,5,5,both,Protein folding and degradation
+Q9BS26,ERP44,5,5,both,Protein folding and degradation
+Q9BUF5,TUBB6,5,5,both,Signaling
+Q9BXP5,SRRT,5,5,both,"Chromatin, DNA and transcription"
+Q9H444,CHMP4B,5,5,both,Transport and trafficking
+Q9HB71,CACYBP,5,5,both,Protein folding and degradation
+Q9NTJ3,SMC4,5,5,both,Other or unclassified
+Q9P2J5,LARS,5,5,both,Translation and ribosome
+Q9UIJ7,AK3,5,5,both,Signaling
+Q9Y224,C14orf166,5,5,both,RNA processing
+Q9Y266,NUDC,5,5,both,"Cytoskeleton, adhesion and matrix"
+Q9Y277,VDAC3,5,5,both,Transport and trafficking
+Q9Y4W6,AFG3L2,5,5,both,Other or unclassified
+Q9Y617,PSAT1,5,5,both,Metabolism and energy
+O14776,TCERG1,5,4,both,"Chromatin, DNA and transcription"
+O43488,AKR7A2,5,4,both,Metabolism and energy
+O75475,PSIP1,5,4,both,"Chromatin, DNA and transcription"
+O76003,GLRX3,5,4,both,Other or unclassified
+O95202,LETM1,5,4,both,Transport and trafficking
+P02511,CRYAB,5,4,both,Protein folding and degradation
+P02763,ORM1,5,4,both,Immune defense and blood
+P02792,FTL,5,4,both,Other or unclassified
+P07741,APRT,5,4,both,Metabolism and energy
+P14927,UQCRB,5,4,both,Metabolism and energy
+P18621,RPL17,5,4,both,Translation and ribosome
+P20839,IMPDH1,5,4,both,RNA processing
+P22570,FDXR,5,4,both,Metabolism and energy
+P26583,HMGB2,5,4,both,Immune defense and blood
+P30050,RPL12,5,4,both,Translation and ribosome
+P46060,RANGAP1,5,4,both,Signaling
+P46379,BAG6,5,4,both,Protein folding and degradation
+P46782,RPS5,5,4,both,Translation and ribosome
+P49591,SARS,5,4,both,Translation and ribosome
+P49755,TMED10,5,4,both,Transport and trafficking
+P56192,MARS,5,4,both,Translation and ribosome
+P57737,CORO7,5,4,both,"Cytoskeleton, adhesion and matrix"
+P60953,CDC42,5,4,both,Signaling
+P61026,RAB10,5,4,both,Signaling
+P63010,AP2B1,5,4,both,Transport and trafficking
+P80188,LCN2,5,4,both,Immune defense and blood
+Q06124,PTPN11,5,4,both,Signaling
+Q07960,ARHGAP1,5,4,both,Signaling
+Q13363,CTBP1,5,4,both,"Chromatin, DNA and transcription"
+Q13561,DCTN2,5,4,both,"Cytoskeleton, adhesion and matrix"
+Q14258,TRIM25,5,4,both,Protein folding and degradation
+Q14444,CAPRIN1,5,4,both,RNA processing
+Q14694,USP10,5,4,both,Protein folding and degradation
+Q14847,LASP1,5,4,both,"Cytoskeleton, adhesion and matrix"
+Q15404,RSU1,5,4,both,Other or unclassified
+Q562R1,ACTBL2,5,4,both,"Cytoskeleton, adhesion and matrix"
+Q9H3N1,TMX1,5,4,both,Metabolism and energy
+Q9NR30,DDX21,5,4,both,RNA processing
+Q9NZL9,MAT2B,5,4,both,Metabolism and energy
+Q9P2R7,SUCLA2,5,4,both,Metabolism and energy
+Q9UBT2,UBA2,5,4,both,Protein folding and degradation
+Q9UNH7,SNX6,5,4,both,Transport and trafficking
+Q9Y2X3,NOP58,5,4,both,RNA processing
+O60234,GMFG,5,3,both,Other or unclassified
+O95299,NDUFA10,5,3,both,Metabolism and energy
+P07203,GPX1,5,3,both,Metabolism and energy
+P13647,KRT5,5,3,both,"Cytoskeleton, adhesion and matrix"
+P19525,EIF2AK2,5,3,both,RNA processing
+P51571,SSR4,5,3,both,Other or unclassified
+Q02818,NUCB1,5,3,both,"Chromatin, DNA and transcription"
+Q14008,CKAP5,5,3,both,"Cytoskeleton, adhesion and matrix"
+Q16629,SRSF7,5,3,both,RNA processing
+Q7L014,DDX46,5,3,both,RNA processing
+Q8TCS8,PNPT1,5,3,both,RNA processing
+Q99627,COPS8,5,3,both,Other or unclassified
+P23141,CES1,5,1,both,Metabolism and energy
+Q13576,IQGAP2,5,0,run1 only,Other or unclassified
+P00751,CFB,4,6,both,Immune defense and blood
+P07339,CTSD,4,6,both,Other or unclassified
+P36222,CHI3L1,4,6,both,Immune defense and blood
+Q8NE71,ABCF1,4,6,both,Other or unclassified
+Q96I99,SUCLG2,4,6,both,Signaling
+O00330,PDHX,4,5,both,Other or unclassified
+O00410,IPO5,4,5,both,Transport and trafficking
+O75746,SLC25A12,4,5,both,Transport and trafficking
+P10599,TXN,4,5,both,"Chromatin, DNA and transcription"
+P27361,MAPK3,4,5,both,Signaling
+P31689,DNAJA1,4,5,both,Protein folding and degradation
+P46976,GYG1,4,5,both,Metabolism and energy
+P51572,BCAP31,4,5,both,Transport and trafficking
+P55769,NHP2L1,4,5,both,RNA processing
+P62750,RPL23A,4,5,both,Translation and ribosome
+P84095,RHOG,4,5,both,Signaling
+Q12907,LMAN2,4,5,both,Transport and trafficking
+Q16666,IFI16,4,5,both,Immune defense and blood
+Q7Z3B4,NUP54,4,5,both,RNA processing
+Q8TDZ2,MICAL1,4,5,both,Metabolism and energy
+Q93009,USP7,4,5,both,Protein folding and degradation
+Q969V3,NCLN,4,5,both,Other or unclassified
+Q99497,PARK7,4,5,both,RNA processing
+Q9UHX1,PUF60,4,5,both,RNA processing
+Q9Y2L1,DIS3,4,5,both,RNA processing
+Q9Y305,ACOT9,4,5,both,Metabolism and energy
+Q9Y3L3,SH3BP1,4,5,both,Signaling
+O00159,MYO1C,4,4,both,"Cytoskeleton, adhesion and matrix"
+O00161,SNAP23,4,4,both,Transport and trafficking
+O00487,PSMD14,4,4,both,Protein folding and degradation
+O00571,DDX3X,4,4,both,Translation and ribosome
+O14744,PRMT5,4,4,both,"Chromatin, DNA and transcription"
+O14976,GAK,4,4,both,Signaling
+O14979,HNRNPDL,4,4,both,RNA processing
+O15511,ARPC5,4,4,both,"Cytoskeleton, adhesion and matrix"
+O60256,PRPSAP2,4,4,both,Other or unclassified
+O75340,PDCD6,4,4,both,Other or unclassified
+O75351,VPS4B,4,4,both,Transport and trafficking
+O75396,SEC22B,4,4,both,Transport and trafficking
+O75947,ATP5H,4,4,both,Metabolism and energy
+O94776,MTA2,4,4,both,"Chromatin, DNA and transcription"
+O95747,OXSR1,4,4,both,Signaling
+P00403,MT-CO2,4,4,both,Metabolism and energy
+P01042,KNG1,4,4,both,Immune defense and blood
+P01857,IGHG1,4,4,both,Immune defense and blood
+P04233,CD74,4,4,both,Protein folding and degradation
+P04350,TUBB4A,4,4,both,Signaling
+P05161,ISG15,4,4,both,Protein folding and degradation
+P07108,DBI,4,4,both,Transport and trafficking
+P07858,CTSB,4,4,both,Other or unclassified
+P08571,CD14,4,4,both,Immune defense and blood
+P08574,CYC1,4,4,both,Metabolism and energy
+P08603,CFH,4,4,both,Immune defense and blood
+P09769,FGR,4,4,both,Immune defense and blood
+P10606,COX5B,4,4,both,Other or unclassified
+P10644,PRKAR1A,4,4,both,Other or unclassified
+P12724,RNASE3,4,4,both,Other or unclassified
+P17096,HMGA1,4,4,both,"Chromatin, DNA and transcription"
+P19404,NDUFV2,4,4,both,Metabolism and energy
+P19623,SRM,4,4,both,Metabolism and energy
+P22087,FBL,4,4,both,RNA processing
+P23919,DTYMK,4,4,both,Metabolism and energy
+P24158,PRTN3,4,4,both,Other or unclassified
+P24534,EEF1B2,4,4,both,Translation and ribosome
+P25789,PSMA4,4,4,both,Protein folding and degradation
+P27169,PON1,4,4,both,Other or unclassified
+P27338,MAOB,4,4,both,Metabolism and energy
+P28065,PSMB9,4,4,both,Protein folding and degradation
+P28070,PSMB4,4,4,both,Protein folding and degradation
+P28676,GCA,4,4,both,Other or unclassified
+P35268,RPL22,4,4,both,Translation and ribosome
+P48637,GSS,4,4,both,Metabolism and energy
+P49247,RPIA,4,4,both,Metabolism and energy
+P49720,PSMB3,4,4,both,Protein folding and degradation
+P49903,SEPHS1,4,4,both,"Chromatin, DNA and transcription"
+P51610,HCFC1,4,4,both,"Chromatin, DNA and transcription"
+P53990,IST1,4,4,both,"Cytoskeleton, adhesion and matrix"
+P55209,NAP1L1,4,4,both,Protein folding and degradation
+P60866,RPS20,4,4,both,Translation and ribosome
+P61626,LYZ,4,4,both,Other or unclassified
+P62266,RPS23,4,4,both,Translation and ribosome
+P62701,RPS4X,4,4,both,Translation and ribosome
+P62851,RPS25,4,4,both,Translation and ribosome
+P68366,TUBA4A,4,4,both,Signaling
+P84098,RPL19,4,4,both,Translation and ribosome
+Q13098,GPS1,4,4,both,Other or unclassified
+Q13310,PABPC4,4,4,both,RNA processing
+Q13509,TUBB3,4,4,both,Signaling
+Q14699,RFTN1,4,4,both,Other or unclassified
+Q14839,CHD4,4,4,both,"Chromatin, DNA and transcription"
+Q15121,PEA15,4,4,both,Transport and trafficking
+Q15126,PMVK,4,4,both,Metabolism and energy
+Q16630,CPSF6,4,4,both,RNA processing
+Q4V328,GRIPAP1,4,4,both,Transport and trafficking
+Q5VYK3,ECM29,4,4,both,Protein folding and degradation
+Q6IAA8,LAMTOR1,4,4,both,Other or unclassified
+Q6IBS0,TWF2,4,4,both,"Cytoskeleton, adhesion and matrix"
+Q6P2E9,EDC4,4,4,both,Other or unclassified
+Q7Z4W1,DCXR,4,4,both,Metabolism and energy
+Q86U42,PABPN1,4,4,both,RNA processing
+Q86X55,CARM1,4,4,both,"Chromatin, DNA and transcription"
+Q8N1G4,LRRC47,4,4,both,Other or unclassified
+Q8TD55,PLEKHO2,4,4,both,Other or unclassified
+Q92614,MYO18A,4,4,both,"Cytoskeleton, adhesion and matrix"
+Q92619,HMHA1,4,4,both,Signaling
+Q92905,COPS5,4,4,both,Other or unclassified
+Q92973,TNPO1,4,4,both,Transport and trafficking
+Q96AE4,FUBP1,4,4,both,"Chromatin, DNA and transcription"
+Q96CX2,KCTD12,4,4,both,Other or unclassified
+Q99439,CNN2,4,4,both,"Cytoskeleton, adhesion and matrix"
+Q99536,VAT1,4,4,both,Metabolism and energy
+Q9BQE5,APOL2,4,4,both,Transport and trafficking
+Q9BVK6,TMED9,4,4,both,Transport and trafficking
+Q9BY43,CHMP4A,4,4,both,Transport and trafficking
+Q9GZZ9,UBA5,4,4,both,Protein folding and degradation
+Q9NTK5,OLA1,4,4,both,Other or unclassified
+Q9P107,GMIP,4,4,both,Signaling
+Q9UBS4,DNAJB11,4,4,both,Protein folding and degradation
+Q9UNS2,COPS3,4,4,both,Other or unclassified
+Q9Y2Q3,GSTK1,4,4,both,Metabolism and energy
+Q9Y371,SH3GLB1,4,4,both,Other or unclassified
+Q9Y6C9,MTCH2,4,4,both,Transport and trafficking
+A0FGR8,ESYT2,4,3,both,Transport and trafficking
+O15355,PPM1G,4,3,both,Signaling
+O43674,NDUFB5,4,3,both,Metabolism and energy
+O60749,SNX2,4,3,both,Transport and trafficking
+O94919,ENDOD1,4,3,both,Immune defense and blood
+O95319,CELF2,4,3,both,RNA processing
+P05106,ITGB3,4,3,both,Signaling
+P07225,PROS1,4,3,both,Immune defense and blood
+P09417,QDPR,4,3,both,Metabolism and energy
+P09661,SNRPA1,4,3,both,RNA processing
+P12110,COL6A2,4,3,both,"Cytoskeleton, adhesion and matrix"
+P13671,C6,4,3,both,Immune defense and blood
+P15531,NME1,4,3,both,Metabolism and energy
+P21912,SDHB,4,3,both,Metabolism and energy
+P22894,MMP8,4,3,both,"Cytoskeleton, adhesion and matrix"
+P26440,IVD,4,3,both,Metabolism and energy
+P29966,MARCKS,4,3,both,"Cytoskeleton, adhesion and matrix"
+P30085,CMPK1,4,3,both,Metabolism and energy
+P30876,POLR2B,4,3,both,"Chromatin, DNA and transcription"
+P33121,ACSL1,4,3,both,Metabolism and energy
+P33241,LSP1,4,3,both,Other or unclassified
+P41218,MNDA,4,3,both,"Chromatin, DNA and transcription"
+P43487,RANBP1,4,3,both,Signaling
+P43686,PSMC4,4,3,both,Protein folding and degradation
+P48147,PREP,4,3,both,Other or unclassified
+P50851,LRBA,4,3,both,Other or unclassified
+P54578,USP14,4,3,both,Protein folding and degradation
+P54727,RAD23B,4,3,both,Protein folding and degradation
+P61201,COPS2,4,3,both,Other or unclassified
+P62913,RPL11,4,3,both,Translation and ribosome
+Q04760,GLO1,4,3,both,Metabolism and energy
+Q13630,TSTA3,4,3,both,Metabolism and energy
+Q14344,GNA13,4,3,both,Signaling
+Q15056,EIF4H,4,3,both,Translation and ribosome
+Q5SSJ5,HP1BP3,4,3,both,"Chromatin, DNA and transcription"
+Q8IY67,RAVER1,4,3,both,RNA processing
+Q8N6H7,ARFGAP2,4,3,both,Signaling
+Q92947,GCDH,4,3,both,Metabolism and energy
+Q99426,TBCB,4,3,both,Protein folding and degradation
+Q99873,PRMT1,4,3,both,Metabolism and energy
+Q9H269,VPS16,4,3,both,Transport and trafficking
+Q9NUQ9,FAM49B,4,3,both,Other or unclassified
+Q9UH99,SUN2,4,3,both,Other or unclassified
+Q9UJ70,NAGK,4,3,both,Immune defense and blood
+Q9Y2J8,PADI2,4,3,both,Other or unclassified
+Q9Y5S9,RBM8A,4,3,both,Translation and ribosome
+Q9Y5X3,SNX5,4,3,both,Transport and trafficking
+O14773,TPP1,4,2,both,Other or unclassified
+O75923,DYSF,4,2,both,Other or unclassified
+P05546,SERPIND1,4,2,both,Immune defense and blood
+P09936,UCHL1,4,2,both,Protein folding and degradation
+P16070,CD44,4,2,both,Signaling
+P26572,MGAT1,4,2,both,Metabolism and energy
+Q12765,SCRN1,4,2,both,Transport and trafficking
+Q7L591,DOK3,4,2,both,Other or unclassified
+Q8TD19,NEK9,4,2,both,Signaling
+Q96BY6,DOCK10,4,2,both,Signaling
+O96019,ACTL6A,4,1,both,"Chromatin, DNA and transcription"
+P25098,ADRBK1,4,1,both,Signaling
+P37198,NUP62,4,1,both,RNA processing
+P48595,SERPINB10,4,0,run1 only,Other or unclassified
+Q13131,PRKAA1,4,0,run1 only,"Chromatin, DNA and transcription"
+Q8NF50,DOCK8,4,0,run1 only,Signaling
+Q9UJS0,SLC25A13,4,0,run1 only,Transport and trafficking
+Q9UNF0,PACSIN2,4,0,run1 only,"Cytoskeleton, adhesion and matrix"
+O43837,IDH3B,3,5,both,Metabolism and energy
+P08240,SRPR,3,5,both,Signaling
+P20674,COX5A,3,5,both,Other or unclassified
+Q07812,BAX,3,5,both,Other or unclassified
+O75531,BANF1,3,4,both,"Chromatin, DNA and transcription"
+P09917,ALOX5,3,4,both,Metabolism and energy
+P35237,SERPINB6,3,4,both,Other or unclassified
+P39019,RPS19,3,4,both,Translation and ribosome
+P40306,PSMB10,3,4,both,Protein folding and degradation
+P47755,CAPZA2,3,4,both,"Cytoskeleton, adhesion and matrix"
+P52888,THOP1,3,4,both,Other or unclassified
+P53602,MVD,3,4,both,Metabolism and energy
+P62280,RPS11,3,4,both,Translation and ribosome
+P80108,GPLD1,3,4,both,Metabolism and energy
+P81605,DCD,3,4,both,Other or unclassified
+Q02543,RPL18A,3,4,both,Translation and ribosome
+Q08752,PPID,3,4,both,Protein folding and degradation
+Q13162,PRDX4,3,4,both,Metabolism and energy
+Q13557,CAMK2D,3,4,both,Signaling
+Q70J99,UNC13D,3,4,both,Transport and trafficking
+Q7Z2W4,ZC3HAV1,3,4,both,RNA processing
+Q96EP5,DAZAP1,3,4,both,RNA processing
+Q96IJ6,GMPPA,3,4,both,Other or unclassified
+Q99541,PLIN2,3,4,both,Other or unclassified
+Q9HCD5,NCOA5,3,4,both,"Chromatin, DNA and transcription"
+Q9NTJ5,SACM1L,3,4,both,Metabolism and energy
+Q9UKK3,PARP4,3,4,both,RNA processing
+Q9Y383,LUC7L2,3,4,both,Other or unclassified
+A3KMH1,VWA8,3,3,both,Other or unclassified
+A6NL28,,3,3,both,Other or unclassified
+O00151,PDLIM1,3,3,both,"Cytoskeleton, adhesion and matrix"
+O00170,AIP,3,3,both,Other or unclassified
+O00203,AP3B1,3,3,both,Transport and trafficking
+O15533,TAPBP,3,3,both,Immune defense and blood
+O43169,CYB5B,3,3,both,Metabolism and energy
+O43615,TIMM44,3,3,both,Transport and trafficking
+O43776,NARS,3,3,both,Translation and ribosome
+O43809,NUDT21,3,3,both,RNA processing
+O60493,SNX3,3,3,both,Transport and trafficking
+O75251,NDUFS7,3,3,both,Metabolism and energy
+O75380,NDUFS6,3,3,both,Metabolism and energy
+O75477,ERLIN1,3,3,both,Metabolism and energy
+O76021,RSL1D1,3,3,both,Other or unclassified
+O94804,STK10,3,3,both,Signaling
+O94903,PROSC,3,3,both,Other or unclassified
+O95168,NDUFB4,3,3,both,Metabolism and energy
+P00734,F2,3,3,both,Immune defense and blood
+P01871,IGHM,3,3,both,Immune defense and blood
+P02652,APOA2,3,3,both,Transport and trafficking
+P02747,C1QC,3,3,both,Immune defense and blood
+P04003,C4BPA,3,3,both,Immune defense and blood
+P05026,ATP1B1,3,3,both,Immune defense and blood
+P05387,RPLP2,3,3,both,Translation and ribosome
+P05388,RPLP0,3,3,both,Translation and ribosome
+P07305,H1F0,3,3,both,"Chromatin, DNA and transcription"
+P09496,CLTA,3,3,both,"Cytoskeleton, adhesion and matrix"
+P11766,ADH5,3,3,both,Metabolism and energy
+P11940,PABPC1,3,3,both,RNA processing
+P13489,RNH1,3,3,both,Other or unclassified
+P15121,AKR1B1,3,3,both,Metabolism and energy
+P16452,EPB42,3,3,both,"Cytoskeleton, adhesion and matrix"
+P22352,GPX3,3,3,both,Metabolism and energy
+P25311,AZGP1,3,3,both,Other or unclassified
+P25815,S100P,3,3,both,Other or unclassified
+P26447,S100A4,3,3,both,Other or unclassified
+P27348,YWHAQ,3,3,both,Other or unclassified
+P28072,PSMB6,3,3,both,Protein folding and degradation
+P28482,MAPK1,3,3,both,"Chromatin, DNA and transcription"
+P30049,ATP5D,3,3,both,Metabolism and energy
+P30519,HMOX2,3,3,both,Metabolism and energy
+P31949,S100A11,3,3,both,Other or unclassified
+P32456,GBP2,3,3,both,Immune defense and blood
+P35249,RFC4,3,3,both,"Chromatin, DNA and transcription"
+P35613,BSG,3,3,both,Immune defense and blood
+P42126,ECI1,3,3,both,Metabolism and energy
+P43034,PAFAH1B1,3,3,both,Metabolism and energy
+P48426,PIP4K2A,3,3,both,Metabolism and energy
+P49207,RPL34,3,3,both,Translation and ribosome
+P51159,RAB27A,3,3,both,Signaling
+P55795,HNRNPH2,3,3,both,RNA processing
+P56537,EIF6,3,3,both,Translation and ribosome
+P56556,NDUFA6,3,3,both,Metabolism and energy
+P58546,MTPN,3,3,both,Other or unclassified
+P61020,RAB5B,3,3,both,Signaling
+P61081,UBE2M,3,3,both,Protein folding and degradation
+P61586,RHOA,3,3,both,Signaling
+P61923,COPZ1,3,3,both,Transport and trafficking
+P62136,PPP1CA,3,3,both,Signaling
+P62310,LSM3,3,3,both,RNA processing
+P62316,SNRPD2,3,3,both,RNA processing
+P62847,RPS24,3,3,both,Translation and ribosome
+P62888,RPL30,3,3,both,Translation and ribosome
+P62899,RPL31,3,3,both,Translation and ribosome
+P62910,RPL32,3,3,both,Translation and ribosome
+P63173,RPL38,3,3,both,Translation and ribosome
+P63279,UBE2I,3,3,both,Protein folding and degradation
+P83731,RPL24,3,3,both,Translation and ribosome
+P84085,ARF5,3,3,both,Signaling
+Q00013,MPP1,3,3,both,Other or unclassified
+Q01469,FABP5,3,3,both,Transport and trafficking
+Q02252,ALDH6A1,3,3,both,Metabolism and energy
+Q03519,TAP2,3,3,both,Immune defense and blood
+Q09028,RBBP4,3,3,both,Protein folding and degradation
+Q10588,BST1,3,3,both,Metabolism and energy
+Q13155,AIMP2,3,3,both,Translation and ribosome
+Q13242,SRSF9,3,3,both,RNA processing
+Q13595,TRA2A,3,3,both,RNA processing
+Q13617,CUL2,3,3,both,Protein folding and degradation
+Q14315,FLNC,3,3,both,"Cytoskeleton, adhesion and matrix"
+Q15293,RCN1,3,3,both,Other or unclassified
+Q15631,TSN,3,3,both,RNA processing
+Q16576,RBBP7,3,3,both,Protein folding and degradation
+Q5JTV8,TOR1AIP1,3,3,both,Other or unclassified
+Q5RKV6,EXOSC6,3,3,both,RNA processing
+Q6UX06,OLFM4,3,3,both,"Cytoskeleton, adhesion and matrix"
+Q7L1Q6,BZW1,3,3,both,Translation and ribosome
+Q7LBR1,CHMP1B,3,3,both,Transport and trafficking
+Q86YV0,RASAL3,3,3,both,Signaling
+Q8IXM2,BAP18,3,3,both,"Chromatin, DNA and transcription"
+Q8NBS9,TXNDC5,3,3,both,Metabolism and energy
+Q8NBX0,SCCPDH,3,3,both,Metabolism and energy
+Q8TEX9,IPO4,3,3,both,Transport and trafficking
+Q8WUM0,NUP133,3,3,both,RNA processing
+Q8WYA6,CTNNBL1,3,3,both,RNA processing
+Q92734,TFG,3,3,both,Transport and trafficking
+Q96C23,GALM,3,3,both,Metabolism and energy
+Q96C86,DCPS,3,3,both,RNA processing
+Q96IU4,ABHD14B,3,3,both,Metabolism and energy
+Q96RQ3,MCCC1,3,3,both,Metabolism and energy
+Q99570,PIK3R4,3,3,both,Signaling
+Q99747,NAPG,3,3,both,Transport and trafficking
+Q9BQA1,WDR77,3,3,both,Other or unclassified
+Q9BTE6,AARSD1,3,3,both,Translation and ribosome
+Q9BUJ2,HNRNPUL1,3,3,both,RNA processing
+Q9BX68,HINT2,3,3,both,Metabolism and energy
+Q9BXS5,AP1M1,3,3,both,Transport and trafficking
+Q9H299,SH3BGRL3,3,3,both,Other or unclassified
+Q9H2U2,PPA2,3,3,both,Other or unclassified
+Q9H4A3,WNK1,3,3,both,Signaling
+Q9NUJ1,ABHD10,3,3,both,Other or unclassified
+Q9UBQ7,GRHPR,3,3,both,Metabolism and energy
+Q9UHV9,PFDN2,3,3,both,Protein folding and degradation
+Q9UKX7,NUP50,3,3,both,RNA processing
+Q9UM07,PADI4,3,3,both,Immune defense and blood
+Q9Y5P6,GMPPB,3,3,both,Signaling
+O43681,ASNA1,3,2,both,Transport and trafficking
+O60264,SMARCA5,3,2,both,"Chromatin, DNA and transcription"
+O60313,OPA1,3,2,both,Signaling
+O60664,PLIN3,3,2,both,Transport and trafficking
+O75494,SRSF10,3,2,both,RNA processing
+O94906,PRPF6,3,2,both,RNA processing
+P01019,AGT,3,2,both,Other or unclassified
+P02790,HPX,3,2,both,Transport and trafficking
+P05165,PCCA,3,2,both,Metabolism and energy
+P06703,S100A6,3,2,both,Other or unclassified
+P09110,ACAA1,3,2,both,Metabolism and energy
+P11678,EPX,3,2,both,Metabolism and energy
+P13688,CEACAM1,3,2,both,Immune defense and blood
+P13861,PRKAR2A,3,2,both,Other or unclassified
+P18077,RPL35A,3,2,both,Translation and ribosome
+P18754,RCC1,3,2,both,"Chromatin, DNA and transcription"
+P20340,RAB6A,3,2,both,Signaling
+P23193,TCEA1,3,2,both,"Chromatin, DNA and transcription"
+P29218,IMPA1,3,2,both,Other or unclassified
+P31937,HIBADH,3,2,both,Metabolism and energy
+P37108,SRP14,3,2,both,RNA processing
+P42166,TMPO,3,2,both,"Chromatin, DNA and transcription"
+P42167,TMPO,3,2,both,"Chromatin, DNA and transcription"
+P46778,RPL21,3,2,both,Translation and ribosome
+P57740,NUP107,3,2,both,RNA processing
+P61769,B2M,3,2,both,Immune defense and blood
+P62312,LSM6,3,2,both,RNA processing
+P62314,SNRPD1,3,2,both,RNA processing
+Q05519,SRSF11,3,2,both,RNA processing
+Q12904,AIMP1,3,2,both,Translation and ribosome
+Q12913,PTPRJ,3,2,both,Signaling
+Q13177,PAK2,3,2,both,Signaling
+Q14141,SEPT6,3,2,both,Signaling
+Q14318,FKBP8,3,2,both,Metabolism and energy
+Q15370,TCEB2,3,2,both,Protein folding and degradation
+Q15738,NSDHL,3,2,both,Metabolism and energy
+Q16762,TST,3,2,both,RNA processing
+Q16775,HAGH,3,2,both,Other or unclassified
+Q7L576,CYFIP1,3,2,both,"Cytoskeleton, adhesion and matrix"
+Q8IX12,CCAR1,3,2,both,"Chromatin, DNA and transcription"
+Q8NFH5,NUP35,3,2,both,RNA processing
+Q8WWY3,PRPF31,3,2,both,RNA processing
+Q8WXX5,DNAJC9,3,2,both,Protein folding and degradation
+Q969G3,SMARCE1,3,2,both,"Chromatin, DNA and transcription"
+Q96G03,PGM2,3,2,both,Metabolism and energy
+Q9BRA2,TXNDC17,3,2,both,Other or unclassified
+Q9BYD1,MRPL13,3,2,both,Translation and ribosome
+Q9BZF1,OSBPL8,3,2,both,Transport and trafficking
+Q9H0C8,ILKAP,3,2,both,Signaling
+Q9H0D6,XRN2,3,2,both,RNA processing
+Q9NTX5,ECHDC1,3,2,both,Metabolism and energy
+Q9NVH1,DNAJC11,3,2,both,Protein folding and degradation
+Q9P0J0,NDUFA13,3,2,both,Metabolism and energy
+Q9P0L0,VAPA,3,2,both,Other or unclassified
+Q9Y285,FARSA,3,2,both,Translation and ribosome
+Q9Y2Z0,SUGT1,3,2,both,Protein folding and degradation
+Q9Y376,CAB39,3,2,both,Other or unclassified
+Q9Y6K5,OAS3,3,2,both,RNA processing
+Q9Y6Y8,SEC23IP,3,2,both,Other or unclassified
+O75436,VPS26A,3,1,both,Transport and trafficking
+O75534,CSDE1,3,1,both,RNA processing
+P05156,CFI,3,1,both,Immune defense and blood
+P13612,ITGA4,3,1,both,Signaling
+P35914,HMGCL,3,1,both,Metabolism and energy
+Q15027,ACAP1,3,1,both,Signaling
+Q15102,PAFAH1B3,3,1,both,Metabolism and energy
+Q96Q11,TRNT1,3,1,both,RNA processing
+Q9BTT0,ANP32E,3,1,both,Protein folding and degradation
+Q9HD42,CHMP1A,3,1,both,"Chromatin, DNA and transcription"
+Q9NQR4,NIT2,3,1,both,Other or unclassified
+Q9Y3D9,MRPS23,3,1,both,Translation and ribosome
+O95182,NDUFA7,3,0,run1 only,Metabolism and energy
+O95573,ACSL3,3,0,run1 only,Metabolism and energy
+P07360,C8G,3,0,run1 only,Immune defense and blood
+P08631,HCK,3,0,run1 only,Immune defense and blood
+P14543,NID1,3,0,run1 only,"Cytoskeleton, adhesion and matrix"
+P15170,GSPT1,3,0,run1 only,Translation and ribosome
+P20042,EIF2S2,3,0,run1 only,Translation and ribosome
+P43246,MSH2,3,0,run1 only,"Chromatin, DNA and transcription"
+P50749,RASSF2,3,0,run1 only,Other or unclassified
+Q13247,SRSF6,3,0,run1 only,RNA processing
+Q13724,MOGS,3,0,run1 only,Other or unclassified
+Q709C8,VPS13C,3,0,run1 only,Transport and trafficking
+Q8N684,CPSF7,3,0,run1 only,RNA processing
+Q92541,RTF1,3,0,run1 only,"Chromatin, DNA and transcription"
+Q99436,PSMB7,3,0,run1 only,Protein folding and degradation
+Q9BRR6,ADPGK,3,0,run1 only,Metabolism and energy
+P24928,POLR2A,2,5,both,"Chromatin, DNA and transcription"
+Q02978,SLC25A11,2,4,both,Transport and trafficking
+Q08378,GOLGA3,2,4,both,Other or unclassified
+Q8IZ83,ALDH16A1,2,4,both,Other or unclassified
+Q9UI12,ATP6V1H,2,4,both,Metabolism and energy
+A5YKK6,CNOT1,2,3,both,Translation and ribosome
+O43451,MGAM,2,3,both,Other or unclassified
+O60884,DNAJA2,2,3,both,Protein folding and degradation
+O75400,PRPF40A,2,3,both,RNA processing
+O75608,LYPLA1,2,3,both,Metabolism and energy
+O96008,TOMM40,2,3,both,Transport and trafficking
+P07948,LYN,2,3,both,Immune defense and blood
+P15927,RPA2,2,3,both,"Chromatin, DNA and transcription"
+P35749,MYH11,2,3,both,"Cytoskeleton, adhesion and matrix"
+P43405,SYK,2,3,both,Immune defense and blood
+P49589,CARS,2,3,both,Translation and ribosome
+P49915,GMPS,2,3,both,Metabolism and energy
+P49959,MRE11A,2,3,both,"Chromatin, DNA and transcription"
+P50402,EMD,2,3,both,"Cytoskeleton, adhesion and matrix"
+P61353,RPL27,2,3,both,Translation and ribosome
+P62820,RAB1A,2,3,both,Signaling
+Q00059,TFAM,2,3,both,"Chromatin, DNA and transcription"
+Q13616,CUL1,2,3,both,Protein folding and degradation
+Q14289,PTK2B,2,3,both,Immune defense and blood
+Q15185,PTGES3,2,3,both,Protein folding and degradation
+Q16539,MAPK14,2,3,both,"Chromatin, DNA and transcription"
+Q6XQN6,NAPRT1,2,3,both,Metabolism and energy
+Q92556,ELMO1,2,3,both,Other or unclassified
+Q92665,MRPS31,2,3,both,Translation and ribosome
+Q96AG4,LRRC59,2,3,both,Other or unclassified
+Q96P48,ARAP1,2,3,both,Signaling
+Q9H5N1,RABEP2,2,3,both,"Cytoskeleton, adhesion and matrix"
+Q9H9A6,LRRC40,2,3,both,Other or unclassified
+Q9NQG5,RPRD1B,2,3,both,"Chromatin, DNA and transcription"
+Q9UBB4,ATXN10,2,3,both,"Cytoskeleton, adhesion and matrix"
+Q9UL25,RAB21,2,3,both,Signaling
+O00483,NDUFA4,2,2,both,Metabolism and energy
+O15160,POLR1C,2,2,both,"Chromatin, DNA and transcription"
+O15173,PGRMC2,2,2,both,Signaling
+O15347,HMGB3,2,2,both,Immune defense and blood
+O15498,YKT6,2,2,both,Metabolism and energy
+O43181,NDUFS4,2,2,both,Metabolism and energy
+O43324,EEF1E1,2,2,both,Translation and ribosome
+O43617,TRAPPC3,2,2,both,Transport and trafficking
+O43747,AP1G1,2,2,both,Transport and trafficking
+O43813,LANCL1,2,2,both,Metabolism and energy
+O60502,MGEA5,2,2,both,Other or unclassified
+O60711,LPXN,2,2,both,"Chromatin, DNA and transcription"
+O60784,TOM1,2,2,both,Transport and trafficking
+O75312,ZNF259,2,2,both,RNA processing
+O75348,ATP6V1G1,2,2,both,Metabolism and energy
+O75368,SH3BGRL,2,2,both,Other or unclassified
+O75439,PMPCB,2,2,both,Other or unclassified
+O75695,RP2,2,2,both,Signaling
+O75964,ATP5L,2,2,both,Metabolism and energy
+O95169,NDUFB8,2,2,both,Metabolism and energy
+O95373,IPO7,2,2,both,Transport and trafficking
+O95571,ETHE1,2,2,both,Metabolism and energy
+O95758,PTBP3,2,2,both,RNA processing
+O95777,NAA38,2,2,both,RNA processing
+O95881,TXNDC12,2,2,both,Metabolism and energy
+P00736,C1R,2,2,both,Immune defense and blood
+P01040,CSTA,2,2,both,"Cytoskeleton, adhesion and matrix"
+P02654,APOC1,2,2,both,Transport and trafficking
+P02686,MBP,2,2,both,Other or unclassified
+P02760,AMBP,2,2,both,Metabolism and energy
+P02765,AHSG,2,2,both,Other or unclassified
+P04271,S100B,2,2,both,"Cytoskeleton, adhesion and matrix"
+P04632,CAPNS1,2,2,both,Other or unclassified
+P04839,CYBB,2,2,both,Metabolism and energy
+P05771,PRKCB,2,2,both,Immune defense and blood
+P06730,EIF4E,2,2,both,Translation and ribosome
+P08123,COL1A2,2,2,both,"Cytoskeleton, adhesion and matrix"
+P08246,ELANE,2,2,both,Other or unclassified
+P08572,COL4A2,2,2,both,"Cytoskeleton, adhesion and matrix"
+P09104,ENO2,2,2,both,Metabolism and energy
+P09669,COX6C,2,2,both,Other or unclassified
+P10153,RNASE2,2,2,both,Metabolism and energy
+P11388,TOP2A,2,2,both,"Chromatin, DNA and transcription"
+P13473,LAMP2,2,2,both,Other or unclassified
+P13761,HLA-DRB1,2,2,both,Other or unclassified
+P13807,GYS1,2,2,both,Metabolism and energy
+P13995,MTHFD2,2,2,both,Metabolism and energy
+P14174,MIF,2,2,both,Immune defense and blood
+P14406,COX7A2,2,2,both,Metabolism and energy
+P14735,IDE,2,2,both,Signaling
+P15153,RAC2,2,2,both,Signaling
+P15374,UCHL3,2,2,both,Protein folding and degradation
+P16403,HIST1H1C,2,2,both,"Chromatin, DNA and transcription"
+P18859,ATP5J,2,2,both,Metabolism and energy
+P19652,ORM2,2,2,both,Immune defense and blood
+P22059,OSBP,2,2,both,Transport and trafficking
+P23786,CPT2,2,2,both,Metabolism and energy
+P24666,ACP1,2,2,both,Signaling
+P25325,MPST,2,2,both,Metabolism and energy
+P25398,RPS12,2,2,both,Translation and ribosome
+P25685,DNAJB1,2,2,both,Protein folding and degradation
+P27144,AK4,2,2,both,Signaling
+P27635,RPL10,2,2,both,Translation and ribosome
+P29372,MPG,2,2,both,"Chromatin, DNA and transcription"
+P32970,CD70,2,2,both,Other or unclassified
+P35542,SAA4,2,2,both,Immune defense and blood
+P35754,GLRX,2,2,both,Metabolism and energy
+P40222,TXLNA,2,2,both,Transport and trafficking
+P41226,UBA7,2,2,both,Protein folding and degradation
+P42766,RPL35,2,2,both,Translation and ribosome
+P43307,SSR1,2,2,both,Other or unclassified
+P43652,AFM,2,2,both,Transport and trafficking
+P46776,RPL27A,2,2,both,Translation and ribosome
+P47914,RPL29,2,2,both,Translation and ribosome
+P48507,GCLM,2,2,both,Other or unclassified
+P48556,PSMD8,2,2,both,Protein folding and degradation
+P49756,RBM25,2,2,both,RNA processing
+P49773,HINT1,2,2,both,Protein folding and degradation
+P49913,CAMP,2,2,both,Immune defense and blood
+P49961,ENTPD1,2,2,both,Signaling
+P50914,RPL14,2,2,both,Translation and ribosome
+P51114,FXR1,2,2,both,RNA processing
+P51148,RAB5C,2,2,both,Signaling
+P51858,HDGF,2,2,both,"Chromatin, DNA and transcription"
+P52292,KPNA2,2,2,both,Transport and trafficking
+P52788,SMS,2,2,both,Metabolism and energy
+P53680,AP2S1,2,2,both,Transport and trafficking
+P55010,EIF5,2,2,both,Translation and ribosome
+P55957,BID,2,2,both,Other or unclassified
+P56134,ATP5J2,2,2,both,Metabolism and energy
+P56385,ATP5I,2,2,both,Metabolism and energy
+P57764,GSDMD,2,2,both,Immune defense and blood
+P61009,SPCS3,2,2,both,Other or unclassified
+P61970,NUTF2,2,2,both,RNA processing
+P62140,PPP1CB,2,2,both,Signaling
+P62318,SNRPD3,2,2,both,RNA processing
+P62857,RPS28,2,2,both,Translation and ribosome
+P63151,PPP2R2A,2,2,both,Other or unclassified
+P68371,TUBB4B,2,2,both,Signaling
+P68402,PAFAH1B2,2,2,both,Metabolism and energy
+P79483,HLA-DRB3,2,2,both,Immune defense and blood
+P80217,IFI35,2,2,both,Immune defense and blood
+P82930,MRPS34,2,2,both,Translation and ribosome
+P84103,SRSF3,2,2,both,RNA processing
+P99999,CYCS,2,2,both,Metabolism and energy
+Q00577,PURA,2,2,both,"Chromatin, DNA and transcription"
+Q01130,SRSF2,2,2,both,RNA processing
+Q01844,EWSR1,2,2,both,RNA processing
+Q04323,UBXN1,2,2,both,Other or unclassified
+Q05209,PTPN12,2,2,both,Signaling
+Q07666,KHDRBS1,2,2,both,RNA processing
+Q08209,PPP3CA,2,2,both,Signaling
+Q10471,GALNT2,2,2,both,Metabolism and energy
+Q12874,SF3A3,2,2,both,RNA processing
+Q13043,STK4,2,2,both,Signaling
+Q13228,SELENBP1,2,2,both,Metabolism and energy
+Q13243,SRSF5,2,2,both,RNA processing
+Q13451,FKBP5,2,2,both,Protein folding and degradation
+Q13838,DDX39B,2,2,both,RNA processing
+Q13868,EXOSC2,2,2,both,RNA processing
+Q13895,BYSL,2,2,both,RNA processing
+Q14011,CIRBP,2,2,both,RNA processing
+Q15003,NCAPH,2,2,both,Other or unclassified
+Q15005,SPCS2,2,2,both,Other or unclassified
+Q15276,RABEP1,2,2,both,Transport and trafficking
+Q15286,RAB35,2,2,both,Signaling
+Q15287,RNPS1,2,2,both,RNA processing
+Q15428,SF3A2,2,2,both,RNA processing
+Q15907,RAB11B,2,2,both,Signaling
+Q16401,PSMD5,2,2,both,Protein folding and degradation
+Q16718,NDUFA5,2,2,both,Metabolism and energy
+Q29RF7,PDS5A,2,2,both,Other or unclassified
+Q2TAY7,SMU1,2,2,both,RNA processing
+Q52LJ0,FAM98B,2,2,both,RNA processing
+Q53GS9,USP39,2,2,both,RNA processing
+Q53H96,PYCRL,2,2,both,Metabolism and energy
+Q53HC9,TSSC1,2,2,both,Other or unclassified
+Q5T6V5,C9orf64,2,2,both,Other or unclassified
+Q5TDH0,DDI2,2,2,both,Other or unclassified
+Q5TEJ8,THEMIS2,2,2,both,Immune defense and blood
+Q6P1J9,CDC73,2,2,both,"Chromatin, DNA and transcription"
+Q6P9B6,TLDC1,2,2,both,Other or unclassified
+Q6PIU2,NCEH1,2,2,both,Metabolism and energy
+Q6UW68,TMEM205,2,2,both,Other or unclassified
+Q6YN16,HSDL2,2,2,both,Metabolism and energy
+Q7KZ85,SUPT6H,2,2,both,RNA processing
+Q7Z794,KRT77,2,2,both,"Cytoskeleton, adhesion and matrix"
+Q86Y46,KRT73,2,2,both,"Cytoskeleton, adhesion and matrix"
+Q86Y82,STX12,2,2,both,Transport and trafficking
+Q8IUE6,HIST2H2AB,2,2,both,"Chromatin, DNA and transcription"
+Q8IUR7,ARMC8,2,2,both,Other or unclassified
+Q8IW45,CARKD,2,2,both,Metabolism and energy
+Q8IYB3,SRRM1,2,2,both,RNA processing
+Q8TDX7,NEK7,2,2,both,Signaling
+Q8WUH6,C12orf23,2,2,both,Other or unclassified
+Q92820,GGH,2,2,both,Other or unclassified
+Q92930,RAB8B,2,2,both,Signaling
+Q96CW1,AP2M1,2,2,both,Transport and trafficking
+Q96EY8,MMAB,2,2,both,Metabolism and energy
+Q96HS1,PGAM5,2,2,both,Other or unclassified
+Q96HY6,DDRGK1,2,2,both,Protein folding and degradation
+Q96IY4,CPB2,2,2,both,Immune defense and blood
+Q96PD5,PGLYRP2,2,2,both,Immune defense and blood
+Q96S44,TP53RK,2,2,both,RNA processing
+Q96SI9,STRBP,2,2,both,RNA processing
+Q99729,HNRNPAB,2,2,both,RNA processing
+Q9BQ39,DDX50,2,2,both,RNA processing
+Q9BR76,CORO1B,2,2,both,"Cytoskeleton, adhesion and matrix"
+Q9BUL8,PDCD10,2,2,both,Other or unclassified
+Q9BVG4,PBDC1,2,2,both,Other or unclassified
+Q9H0E2,TOLLIP,2,2,both,Immune defense and blood
+Q9H0S4,DDX47,2,2,both,RNA processing
+Q9H0U3,MAGT1,2,2,both,Transport and trafficking
+Q9H2M9,RAB3GAP2,2,2,both,Signaling
+Q9H2W6,MRPL46,2,2,both,Translation and ribosome
+Q9H3K6,BOLA2,2,2,both,Other or unclassified
+Q9H4G4,GLIPR2,2,2,both,Other or unclassified
+Q9H845,ACAD9,2,2,both,Metabolism and energy
+Q9HAV7,GRPEL1,2,2,both,Protein folding and degradation
+Q9HBL7,PLGRKT,2,2,both,Immune defense and blood
+Q9HC38,GLOD4,2,2,both,Other or unclassified
+Q9NRK6,ABCB10,2,2,both,Transport and trafficking
+Q9NRN7,AASDHPPT,2,2,both,Metabolism and energy
+Q9NS69,TOMM22,2,2,both,Signaling
+Q9NUQ8,ABCF3,2,2,both,Immune defense and blood
+Q9NVI7,ATAD3A,2,2,both,Other or unclassified
+Q9NWU2,GID8,2,2,both,Signaling
+Q9NZT2,OGFR,2,2,both,Signaling
+Q9UBE0,SAE1,2,2,both,Protein folding and degradation
+Q9UBV8,PEF1,2,2,both,Other or unclassified
+Q9UKD2,MRTO4,2,2,both,RNA processing
+Q9UKF6,CPSF3,2,2,both,RNA processing
+Q9UKK9,NUDT5,2,2,both,RNA processing
+Q9UPN7,PPP6R1,2,2,both,Other or unclassified
+Q9Y333,LSM2,2,2,both,RNA processing
+Q9Y394,DHRS7,2,2,both,Metabolism and energy
+Q9Y5M8,SRPRB,2,2,both,Signaling
+Q9Y696,CLIC4,2,2,both,Metabolism and energy
+Q9Y697,NFS1,2,2,both,Metabolism and energy
+Q9Y6M9,NDUFB9,2,2,both,Metabolism and energy
+O00391,QSOX1,2,1,both,Metabolism and energy
+O14745,SLC9A3R1,2,1,both,Signaling
+O43852,CALU,2,1,both,Other or unclassified
+O60231,DHX16,2,1,both,RNA processing
+O60762,DPM1,2,1,both,Metabolism and energy
+O60832,DKC1,2,1,both,RNA processing
+O95295,SNAPIN,2,1,both,Transport and trafficking
+P01861,IGHG4,2,1,both,Immune defense and blood
+P02533,KRT14,2,1,both,"Cytoskeleton, adhesion and matrix"
+P04424,ASL,2,1,both,Metabolism and energy
+P11182,DBT,2,1,both,Metabolism and energy
+P22033,MUT,2,1,both,Metabolism and energy
+P22307,SCP2,2,1,both,Metabolism and energy
+P26885,FKBP2,2,1,both,Metabolism and energy
+P32519,ELF1,2,1,both,"Chromatin, DNA and transcription"
+P36507,MAP2K2,2,1,both,Signaling
+P51970,NDUFA8,2,1,both,Metabolism and energy
+P52732,KIF11,2,1,both,"Cytoskeleton, adhesion and matrix"
+P63000,RAC1,2,1,both,Signaling
+Q13435,SF3B2,2,1,both,RNA processing
+Q13464,ROCK1,2,1,both,Signaling
+Q13555,CAMK2G,2,1,both,Signaling
+Q14C86,GAPVD1,2,1,both,Signaling
+Q15006,EMC2,2,1,both,Other or unclassified
+Q15020,SART3,2,1,both,RNA processing
+Q6P4A8,PLBD1,2,1,both,Other or unclassified
+Q8IWB7,WDFY1,2,1,both,Other or unclassified
+Q8IXM3,MRPL41,2,1,both,Translation and ribosome
+Q92879,CELF1,2,1,both,RNA processing
+Q93050,ATP6V0A1,2,1,both,Metabolism and energy
+Q96DI7,SNRNP40,2,1,both,RNA processing
+Q99567,NUP88,2,1,both,RNA processing
+Q9BSD7,NTPCR,2,1,both,Other or unclassified
+Q9BUQ8,DDX23,2,1,both,RNA processing
+Q9BV38,WDR18,2,1,both,Other or unclassified
+Q9BV40,VAMP8,2,1,both,Immune defense and blood
+Q9BVC6,TMEM109,2,1,both,Transport and trafficking
+Q9BZZ5,API5,2,1,both,Other or unclassified
+Q9GZT8,NIF3L1,2,1,both,Other or unclassified
+Q9H1E3,NUCKS1,2,1,both,"Chromatin, DNA and transcription"
+Q9H6W3,NO66,2,1,both,"Chromatin, DNA and transcription"
+Q9NPD3,EXOSC4,2,1,both,RNA processing
+Q9NVP1,DDX18,2,1,both,RNA processing
+Q9NWB6,ARGLU1,2,1,both,RNA processing
+Q9UBI1,COMMD3,2,1,both,Protein folding and degradation
+Q9UBV2,SEL1L,2,1,both,Other or unclassified
+Q9UI08,EVL,2,1,both,"Cytoskeleton, adhesion and matrix"
+Q9UI09,NDUFA12,2,1,both,Metabolism and energy
+Q9UIQ6,LNPEP,2,1,both,Other or unclassified
+Q9Y2Q9,MRPS28,2,1,both,Translation and ribosome
+Q9Y3E7,CHMP3,2,1,both,Transport and trafficking
+Q9Y450,HBS1L,2,1,both,Translation and ribosome
+Q9Y512,SAMM50,2,1,both,Other or unclassified
+Q9Y5J7,TIMM9,2,1,both,Protein folding and degradation
+A4D1P6,WDR91,2,0,run1 only,Other or unclassified
+O14656,TOR1A,2,0,run1 only,Protein folding and degradation
+O15212,PFDN6,2,0,run1 only,Protein folding and degradation
+O15294,OGT,2,0,run1 only,Protein folding and degradation
+O75663,TIPRL,2,0,run1 only,Other or unclassified
+O94826,TOMM70A,2,0,run1 only,Other or unclassified
+P00746,CFD,2,0,run1 only,Immune defense and blood
+P06493,CDK1,2,0,run1 only,Signaling
+P11216,PYGB,2,0,run1 only,Metabolism and energy
+P12259,F5,2,0,run1 only,Immune defense and blood
+P15498,VAV1,2,0,run1 only,Signaling
+P27986,PIK3R1,2,0,run1 only,Signaling
+P30042,C21orf33,2,0,run1 only,Other or unclassified
+P35611,ADD1,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+P42285,SKIV2L2,2,0,run1 only,RNA processing
+P45973,CBX5,2,0,run1 only,Other or unclassified
+P52306,RAP1GDS1,2,0,run1 only,Signaling
+P54687,BCAT1,2,0,run1 only,Metabolism and energy
+Q01995,TAGLN,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q02809,PLOD1,2,0,run1 only,Metabolism and energy
+Q10570,CPSF1,2,0,run1 only,RNA processing
+Q12912,LRMP,2,0,run1 only,Immune defense and blood
+Q13123,IK,2,0,run1 only,RNA processing
+Q14112,NID2,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q14643,ITPR1,2,0,run1 only,Signaling
+Q14696,MESDC2,2,0,run1 only,Protein folding and degradation
+Q15042,RAB3GAP1,2,0,run1 only,Signaling
+Q15628,TRADD,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q16769,,2,0,run1 only,Metabolism and energy
+Q8N766,EMC1,2,0,run1 only,Other or unclassified
+Q8TCJ2,STT3B,2,0,run1 only,Metabolism and energy
+Q96EE3,SEH1L,2,0,run1 only,RNA processing
+Q96FS4,SIPA1,2,0,run1 only,Signaling
+Q96GK7,FAHD2A,2,0,run1 only,Metabolism and energy
+Q96K76,USP47,2,0,run1 only,Protein folding and degradation
+Q96L92,SNX27,2,0,run1 only,Transport and trafficking
+Q96P70,IPO9,2,0,run1 only,Protein folding and degradation
+Q96ST3,SIN3A,2,0,run1 only,"Chromatin, DNA and transcription"
+Q9BPX3,NCAPG,2,0,run1 only,Other or unclassified
+Q9BQG0,MYBBP1A,2,0,run1 only,RNA processing
+Q9BTZ2,DHRS4,2,0,run1 only,Metabolism and energy
+Q9H0U4,RAB1B,2,0,run1 only,Signaling
+Q9HC35,EML4,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q9NP81,SARS2,2,0,run1 only,Translation and ribosome
+Q9NPA0,EMC7,2,0,run1 only,Other or unclassified
+Q9NPJ3,ACOT13,2,0,run1 only,Metabolism and energy
+Q9NQT8,KIF13B,2,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q9NQX3,GPHN,2,0,run1 only,Metabolism and energy
+Q9NRX2,MRPL17,2,0,run1 only,Translation and ribosome
+Q9NZ45,CISD1,2,0,run1 only,Metabolism and energy
+Q9UHD2,TBK1,2,0,run1 only,Immune defense and blood
+Q9UHG3,PCYOX1,2,0,run1 only,Metabolism and energy
+Q9UI30,TRMT112,2,0,run1 only,RNA processing
+Q9UKV3,ACIN1,2,0,run1 only,RNA processing
+Q9UQM7,CAMK2A,2,0,run1 only,Signaling
+Q9Y315,DERA,2,0,run1 only,Metabolism and energy
+Q9Y3B7,MRPL11,2,0,run1 only,Translation and ribosome
+P07357,C8A,1,3,both,Immune defense and blood
+P30273,FCER1G,1,3,both,Immune defense and blood
+P32455,GBP1,1,3,both,Immune defense and blood
+Q8N3D4,EHBP1L1,1,3,both,Other or unclassified
+O00422,SAP18,1,2,both,RNA processing
+O43172,PRPF4,1,2,both,RNA processing
+O75792,RNASEH2A,1,2,both,Other or unclassified
+O94973,AP2A2,1,2,both,Transport and trafficking
+P01859,IGHG2,1,2,both,Immune defense and blood
+P04080,CSTB,1,2,both,Other or unclassified
+P04275,VWF,1,2,both,Immune defense and blood
+P06454,PTMA,1,2,both,Other or unclassified
+P08648,ITGA5,1,2,both,Signaling
+P19388,POLR2E,1,2,both,"Chromatin, DNA and transcription"
+P23142,FBLN1,1,2,both,"Cytoskeleton, adhesion and matrix"
+P36873,PPP1CC,1,2,both,Signaling
+P46783,RPS10,1,2,both,Translation and ribosome
+P50238,CRIP1,1,2,both,Other or unclassified
+P55058,PLTP,1,2,both,Transport and trafficking
+P57772,EEFSEC,1,2,both,Translation and ribosome
+P61964,WDR5,1,2,both,"Chromatin, DNA and transcription"
+P62304,SNRPE,1,2,both,RNA processing
+Q06265,EXOSC9,1,2,both,RNA processing
+Q10713,PMPCA,1,2,both,Other or unclassified
+Q13501,SQSTM1,1,2,both,Immune defense and blood
+Q13564,NAE1,1,2,both,Protein folding and degradation
+Q13618,CUL3,1,2,both,Protein folding and degradation
+Q6WKZ4,RAB11FIP1,1,2,both,Transport and trafficking
+Q8WWI1,LMO7,1,2,both,Other or unclassified
+Q92626,PXDN,1,2,both,Immune defense and blood
+Q9BXR0,QTRT1,1,2,both,RNA processing
+Q9BZQ8,FAM129A,1,2,both,Translation and ribosome
+Q9NR45,NANS,1,2,both,Metabolism and energy
+Q9NT62,ATG3,1,2,both,Protein folding and degradation
+Q9UHB9,SRP68,1,2,both,RNA processing
+A2RRP1,NBAS,1,1,both,Transport and trafficking
+A5A3E0,POTEF,1,1,both,Other or unclassified
+B2RXH4,BTBD18,1,1,both,"Chromatin, DNA and transcription"
+B9A064,IGLL5,1,1,both,Immune defense and blood
+O00115,DNASE2,1,1,both,Other or unclassified
+O00148,DDX39A,1,1,both,RNA processing
+O00217,NDUFS8,1,1,both,Metabolism and energy
+O00442,RTCA,1,1,both,Metabolism and energy
+O00505,KPNA3,1,1,both,Transport and trafficking
+O00560,SDCBP,1,1,both,"Cytoskeleton, adhesion and matrix"
+O00743,PPP6C,1,1,both,Immune defense and blood
+O14618,CCS,1,1,both,Protein folding and degradation
+O14828,SCAMP3,1,1,both,Transport and trafficking
+O14874,BCKDK,1,1,both,Metabolism and energy
+O14929,HAT1,1,1,both,Metabolism and energy
+O14933,UBE2L6,1,1,both,Protein folding and degradation
+O14949,UQCRQ,1,1,both,Metabolism and energy
+O14964,HGS,1,1,both,Transport and trafficking
+O14974,PPP1R12A,1,1,both,"Cytoskeleton, adhesion and matrix"
+O15063,KIAA0355,1,1,both,Other or unclassified
+O15116,LSM1,1,1,both,RNA processing
+O15305,PMM2,1,1,both,Metabolism and energy
+O43399,TPD52L2,1,1,both,Other or unclassified
+O43447,PPIH,1,1,both,RNA processing
+O43598,DNPH1,1,1,both,Metabolism and energy
+O43676,,1,1,both,Metabolism and energy
+O43678,NDUFA2,1,1,both,Metabolism and energy
+O60488,ACSL4,1,1,both,Metabolism and energy
+O60547,GMDS,1,1,both,Metabolism and energy
+O60879,,1,1,both,Other or unclassified
+O60888,CUTA,1,1,both,Other or unclassified
+O75438,NDUFB1,1,1,both,Metabolism and energy
+O75558,STX11,1,1,both,Immune defense and blood
+O75594,PGLYRP1,1,1,both,Immune defense and blood
+O75629,CREG1,1,1,both,Other or unclassified
+O75915,ARL6IP5,1,1,both,"Cytoskeleton, adhesion and matrix"
+O75970,MPDZ,1,1,both,Other or unclassified
+O94886,TMEM63A,1,1,both,Transport and trafficking
+O95178,NDUFB2,1,1,both,Metabolism and energy
+O95236,APOL3,1,1,both,Transport and trafficking
+P00441,SOD1,1,1,both,Metabolism and energy
+P00540,,1,1,both,Signaling
+P00742,F10,1,1,both,Immune defense and blood
+P01034,CST3,1,1,both,Other or unclassified
+P01619,,1,1,both,Immune defense and blood
+P01621,,1,1,both,Other or unclassified
+P01717,,1,1,both,Immune defense and blood
+P01771,,1,1,both,Other or unclassified
+P01781,,1,1,both,Other or unclassified
+P01859;2/P01860/P01859,,1,1,both,Other or unclassified
+P01892,HLA-A,1,1,both,Other or unclassified
+P01909,HLA-DQA1,1,1,both,Immune defense and blood
+P01920,HLA-DQB1,1,1,both,Immune defense and blood
+P02462,COL4A1,1,1,both,"Cytoskeleton, adhesion and matrix"
+P02745,C1QA,1,1,both,Immune defense and blood
+P02746,C1QB,1,1,both,Immune defense and blood
+P02749,APOH,1,1,both,Other or unclassified
+P04433,,1,1,both,Immune defense and blood
+P04440,HLA-DPB1,1,1,both,Immune defense and blood
+P05090,APOD,1,1,both,Transport and trafficking
+P05114,HMGN1,1,1,both,"Chromatin, DNA and transcription"
+P05141,SLC25A5,1,1,both,Transport and trafficking
+P05204,HMGN2,1,1,both,"Chromatin, DNA and transcription"
+P05386,RPLP1,1,1,both,Translation and ribosome
+P06132,UROD,1,1,both,Metabolism and energy
+P07358,C8B,1,1,both,Immune defense and blood
+P07686,HEXB,1,1,both,Metabolism and energy
+P07942,LAMB1,1,1,both,"Cytoskeleton, adhesion and matrix"
+P08473,MME,1,1,both,Other or unclassified
+P08519,LPA,1,1,both,Transport and trafficking
+P08637,FCGR3A,1,1,both,Immune defense and blood
+P09326,CD48,1,1,both,Immune defense and blood
+P09493,TPM1,1,1,both,"Cytoskeleton, adhesion and matrix"
+P0C0L4,C4A,1,1,both,Immune defense and blood
+P10155,TROVE2,1,1,both,RNA processing
+P10412,HIST1H1E,1,1,both,"Chromatin, DNA and transcription"
+P11166,SLC2A1,1,1,both,Transport and trafficking
+P11171,EPB41,1,1,both,"Cytoskeleton, adhesion and matrix"
+P11234,RALB,1,1,both,Signaling
+P12235,SLC25A4,1,1,both,Transport and trafficking
+P12236,SLC25A6,1,1,both,Transport and trafficking
+P12694,BCKDHA,1,1,both,Metabolism and energy
+P12931,SRC,1,1,both,Immune defense and blood
+P13693,TPT1,1,1,both,Other or unclassified
+P13762,HLA-DRB4,1,1,both,Immune defense and blood
+P13797,PLS3,1,1,both,"Cytoskeleton, adhesion and matrix"
+P14209,CD99,1,1,both,"Cytoskeleton, adhesion and matrix"
+P14222,PRF1,1,1,both,Other or unclassified
+P15924,DSP,1,1,both,"Chromatin, DNA and transcription"
+P16104,H2AFX,1,1,both,"Chromatin, DNA and transcription"
+P16150,SPN,1,1,both,Other or unclassified
+P19256,CD58,1,1,both,Immune defense and blood
+P20160,AZU1,1,1,both,Other or unclassified
+P20339,RAB5A,1,1,both,Signaling
+P21291,CSRP1,1,1,both,Other or unclassified
+P22392,NME2,1,1,both,"Chromatin, DNA and transcription"
+P23083,,1,1,both,Immune defense and blood
+P24557,TBXAS1,1,1,both,Metabolism and energy
+P25208,NFYB,1,1,both,"Chromatin, DNA and transcription"
+P26022,PTX3,1,1,both,Other or unclassified
+P28907,CD38,1,1,both,Signaling
+P29466,CASP1,1,1,both,Other or unclassified
+P30046,DDT,1,1,both,Metabolism and energy
+P31749,AKT1,1,1,both,Translation and ribosome
+P31997,CEACAM8,1,1,both,Immune defense and blood
+P32321,DCTD,1,1,both,Other or unclassified
+P33240,CSTF2,1,1,both,RNA processing
+P34931,HSPA1L,1,1,both,Other or unclassified
+P35244,RPA3,1,1,both,"Chromatin, DNA and transcription"
+P35580,MYH10,1,1,both,Signaling
+P35637,FUS,1,1,both,RNA processing
+P35900,KRT20,1,1,both,"Cytoskeleton, adhesion and matrix"
+P38159,RBMX,1,1,both,RNA processing
+P39687,ANP32A,1,1,both,"Chromatin, DNA and transcription"
+P40199,CEACAM6,1,1,both,Immune defense and blood
+P41091,EIF2S3,1,1,both,Translation and ribosome
+P41227,NAA10,1,1,both,Metabolism and energy
+P42574,CASP3,1,1,both,Other or unclassified
+P42677,RPS27,1,1,both,Translation and ribosome
+P43897,TSFM,1,1,both,Translation and ribosome
+P47224,RABIF,1,1,both,Signaling
+P48449,LSS,1,1,both,Metabolism and energy
+P48506,GCLC,1,1,both,Metabolism and energy
+P49006,MARCKSL1,1,1,both,"Cytoskeleton, adhesion and matrix"
+P49354,FNTA,1,1,both,Metabolism and energy
+P49406,MRPL19,1,1,both,Translation and ribosome
+P49419,ALDH7A1,1,1,both,Metabolism and energy
+P49441,INPP1,1,1,both,Other or unclassified
+P50416,CPT1A,1,1,both,Metabolism and energy
+P51649,ALDH5A1,1,1,both,Metabolism and energy
+P53634,CTSC,1,1,both,Other or unclassified
+P54105,CLNS1A,1,1,both,RNA processing
+P54652,HSPA2,1,1,both,Protein folding and degradation
+P55036,PSMD4,1,1,both,Protein folding and degradation
+P56524,HDAC4,1,1,both,"Chromatin, DNA and transcription"
+P60201,PLP1,1,1,both,Other or unclassified
+P60520,GABARAPL2,1,1,both,Transport and trafficking
+P60891,PRPS1,1,1,both,Metabolism and energy
+P60903,S100A10,1,1,both,Other or unclassified
+P61006,RAB8A,1,1,both,Signaling
+P61019,RAB2A,1,1,both,Signaling
+P61088,UBE2N,1,1,both,Protein folding and degradation
+P61225,RAP2B,1,1,both,Signaling
+P62306,SNRPF,1,1,both,RNA processing
+P62841,RPS15,1,1,both,Translation and ribosome
+P63208,SKP1,1,1,both,Protein folding and degradation
+P67809,YBX1,1,1,both,RNA processing
+P80303,NUCB2,1,1,both,"Chromatin, DNA and transcription"
+P80748,,1,1,both,Immune defense and blood
+P84090,ERH,1,1,both,Other or unclassified
+Q01081,U2AF1,1,1,both,RNA processing
+Q01085,TIAL1,1,1,both,RNA processing
+Q01650,SLC7A5,1,1,both,Transport and trafficking
+Q02338,BDH1,1,1,both,Metabolism and energy
+Q02750,MAP2K1,1,1,both,Signaling
+Q04206,RELA,1,1,both,"Chromatin, DNA and transcription"
+Q04941,PLP2,1,1,both,Other or unclassified
+Q05048,CSTF1,1,1,both,RNA processing
+Q08379,GOLGA2,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q08722,CD47,1,1,both,Immune defense and blood
+Q08AM6,VAC14,1,1,both,Other or unclassified
+Q12899,TRIM26,1,1,both,Immune defense and blood
+Q12979,ABR,1,1,both,Signaling
+Q13268,DHRS2,1,1,both,Metabolism and energy
+Q13303,KCNAB2,1,1,both,Metabolism and energy
+Q13409,DYNC1I2,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q13445,TMED1,1,1,both,Immune defense and blood
+Q13510,ASAH1,1,1,both,Metabolism and energy
+Q13885,TUBB2A,1,1,both,Signaling
+Q13907,IDI1,1,1,both,Metabolism and energy
+Q14157,UBAP2L,1,1,both,Other or unclassified
+Q14213,EBI3,1,1,both,Other or unclassified
+Q14956,GPNMB,1,1,both,Other or unclassified
+Q15120,PDK3,1,1,both,Metabolism and energy
+Q15369,TCEB1,1,1,both,Protein folding and degradation
+Q15427,SF3B4,1,1,both,RNA processing
+Q15750,TAB1,1,1,both,Other or unclassified
+Q15758,SLC1A5,1,1,both,Signaling
+Q15843,NEDD8,1,1,both,Protein folding and degradation
+Q15942,ZYX,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q16134,ETFDH,1,1,both,Metabolism and energy
+Q16650,,1,1,both,"Chromatin, DNA and transcription"
+Q3KQV9,UAP1L1,1,1,both,Metabolism and energy
+Q3MHD2,LSM12,1,1,both,Other or unclassified
+Q4G0N4,NADK2,1,1,both,Metabolism and energy
+Q4G176,ACSF3,1,1,both,Metabolism and energy
+Q53GQ0,HSD17B12,1,1,both,Metabolism and energy
+Q53QZ3,ARHGAP15,1,1,both,Signaling
+Q5EG05,CARD16,1,1,both,Other or unclassified
+Q5T447,HECTD3,1,1,both,Protein folding and degradation
+Q66GS9,CEP135,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q68EM7,ARHGAP17,1,1,both,Signaling
+Q69YZ2,,1,1,both,Other or unclassified
+Q6GMV3,PTRHD1,1,1,both,Other or unclassified
+Q6UN15,FIP1L1,1,1,both,RNA processing
+Q6YP21,CCBL2,1,1,both,Metabolism and energy
+Q71UM5,RPS27L,1,1,both,Translation and ribosome
+Q7L2H7,EIF3M,1,1,both,Translation and ribosome
+Q7Z406,MYH14,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q7Z6I6,ARHGAP30,1,1,both,Signaling
+Q86TI0,TBC1D1,1,1,both,Signaling
+Q86V81,ALYREF,1,1,both,RNA processing
+Q86VR2,FAM134C,1,1,both,Other or unclassified
+Q8IXT5,RBM12B,1,1,both,RNA processing
+Q8N5K1,CISD2,1,1,both,Other or unclassified
+Q8NBF2,NHLRC2,1,1,both,Other or unclassified
+Q8NC56,LEMD2,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q8NCA5,FAM98A,1,1,both,Other or unclassified
+Q8NE62,CHDH,1,1,both,Metabolism and energy
+Q8NF91,SYNE1,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q8NFW8,CMAS,1,1,both,Metabolism and energy
+Q8WWP7,GIMAP1,1,1,both,Signaling
+Q92530,PSMF1,1,1,both,Protein folding and degradation
+Q92572,AP3S1,1,1,both,Transport and trafficking
+Q92597,NDRG1,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q92643,PIGK,1,1,both,Metabolism and energy
+Q92688,ANP32B,1,1,both,Protein folding and degradation
+Q92882,OSTF1,1,1,both,Other or unclassified
+Q93034,CUL5,1,1,both,Protein folding and degradation
+Q969T9,WBP2,1,1,both,Other or unclassified
+Q969X5,ERGIC1,1,1,both,Transport and trafficking
+Q96CV9,OPTN,1,1,both,Immune defense and blood
+Q96E11,MRRF,1,1,both,Translation and ribosome
+Q96GX9,APIP,1,1,both,Metabolism and energy
+Q99417,MYCBP,1,1,both,"Chromatin, DNA and transcription"
+Q99459,CDC5L,1,1,both,RNA processing
+Q99584,S100A13,1,1,both,Transport and trafficking
+Q99613,EIF3C,1,1,both,Translation and ribosome
+Q9BPX5,ARPC5L,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9BTU6,PI4K2A,1,1,both,Metabolism and energy
+Q9BUT1,BDH2,1,1,both,Metabolism and energy
+Q9BVA1,TUBB2B,1,1,both,Signaling
+Q9BWM7,SFXN3,1,1,both,Metabolism and energy
+Q9C037,TRIM4,1,1,both,Protein folding and degradation
+Q9GZP4,PITHD1,1,1,both,"Chromatin, DNA and transcription"
+Q9GZT3,SLIRP,1,1,both,RNA processing
+Q9H307,PNN,1,1,both,RNA processing
+Q9H488,POFUT1,1,1,both,Metabolism and energy
+Q9H4B7,TUBB1,1,1,both,Signaling
+Q9H4E7,DEF6,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9H4I3,TRABD,1,1,both,Other or unclassified
+Q9H4L5,OSBPL3,1,1,both,Transport and trafficking
+Q9H5X1,FAM96A,1,1,both,Other or unclassified
+Q9H6R4,NOL6,1,1,both,RNA processing
+Q9HA64,FN3KRP,1,1,both,Metabolism and energy
+Q9HAN9,NMNAT1,1,1,both,Metabolism and energy
+Q9HB40,SCPEP1,1,1,both,Other or unclassified
+Q9HCN8,SDF2L1,1,1,both,Other or unclassified
+Q9HD89,RETN,1,1,both,Other or unclassified
+Q9NP72,RAB18,1,1,both,Signaling
+Q9NPQ8,RIC8A,1,1,both,Protein folding and degradation
+Q9NR46,SH3GLB2,1,1,both,Other or unclassified
+Q9NRG0,,1,1,both,"Chromatin, DNA and transcription"
+Q9NRG1,PRTFDC1,1,1,both,Other or unclassified
+Q9NTZ6,RBM12,1,1,both,RNA processing
+Q9NV31,IMP3,1,1,both,RNA processing
+Q9NV70,EXOC1,1,1,both,Immune defense and blood
+Q9NVA2,SEPT11,1,1,both,Signaling
+Q9NVN3,RIC8B,1,1,both,Protein folding and degradation
+Q9NVZ3,NECAP2,1,1,both,Transport and trafficking
+Q9NX14,NDUFB11,1,1,both,Metabolism and energy
+Q9NXG2,THUMPD1,1,1,both,Other or unclassified
+Q9NYF8,BCLAF1,1,1,both,"Chromatin, DNA and transcription"
+Q9NYJ8,TAB2,1,1,both,Other or unclassified
+Q9NZJ7,MTCH1,1,1,both,Transport and trafficking
+Q9NZT1,CALML5,1,1,both,Other or unclassified
+Q9P287,BCCIP,1,1,both,"Chromatin, DNA and transcription"
+Q9P2A4,ABI3,1,1,both,Other or unclassified
+Q9P2D3,HEATR5B,1,1,both,Transport and trafficking
+Q9UBQ0,VPS29,1,1,both,Transport and trafficking
+Q9UBQ5,EIF3K,1,1,both,Translation and ribosome
+Q9UBX3,SLC25A10,1,1,both,Transport and trafficking
+Q9UEY8,ADD3,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9UGI8,TES,1,1,both,Other or unclassified
+Q9UHA4,LAMTOR3,1,1,both,Other or unclassified
+Q9UI10,EIF2B4,1,1,both,Translation and ribosome
+Q9UI17,DMGDH,1,1,both,Metabolism and energy
+Q9ULC4,MCTS1,1,1,both,Translation and ribosome
+Q9ULC6,,1,1,both,Other or unclassified
+Q9ULW0,TPX2,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9ULZ3,PYCARD,1,1,both,Immune defense and blood
+Q9UMY4,SNX12,1,1,both,Transport and trafficking
+Q9UN37,VPS4A,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9UNX4,WDR3,1,1,both,Other or unclassified
+Q9UPY3,,1,1,both,RNA processing
+Q9Y2I8,WDR37,1,1,both,Other or unclassified
+Q9Y2S7,POLDIP2,1,1,both,"Chromatin, DNA and transcription"
+Q9Y2Z9,,1,1,both,Metabolism and energy
+Q9Y3A6,TMED5,1,1,both,Transport and trafficking
+Q9Y3C6,PPIL1,1,1,both,RNA processing
+Q9Y3C8,UFC1,1,1,both,Protein folding and degradation
+Q9Y587,AP4S1,1,1,both,Transport and trafficking
+Q9Y679,AUP1,1,1,both,Other or unclassified
+Q9Y6D9,MAD1L1,1,1,both,"Cytoskeleton, adhesion and matrix"
+Q9Y6E0,STK24,1,1,both,Signaling
+O00182,LGALS9,1,0,run1 only,Immune defense and blood
+O14672,ADAM10,1,0,run1 only,Other or unclassified
+O15269,SPTLC1,1,0,run1 only,Metabolism and energy
+O15357,INPPL1,1,0,run1 only,Immune defense and blood
+O43292,GPAA1,1,0,run1 only,Other or unclassified
+O43395,PRPF3,1,0,run1 only,RNA processing
+O75306,NDUFS2,1,0,run1 only,Metabolism and energy
+O75828,CBR3,1,0,run1 only,Metabolism and energy
+O75880,SCO1,1,0,run1 only,Protein folding and degradation
+O75935,DCTN3,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+O75995,SASH3,1,0,run1 only,Other or unclassified
+O95292,VAPB,1,0,run1 only,Other or unclassified
+O95352,ATG7,1,0,run1 only,Protein folding and degradation
+O95486,SEC24A,1,0,run1 only,Transport and trafficking
+O95865,DDAH2,1,0,run1 only,Other or unclassified
+P01714,,1,0,run1 only,Immune defense and blood
+P02753,RBP4,1,0,run1 only,Transport and trafficking
+P04181,OAT,1,0,run1 only,Metabolism and energy
+P04211,,1,0,run1 only,Immune defense and blood
+P05089,ARG1,1,0,run1 only,Immune defense and blood
+P06681,C2,1,0,run1 only,Immune defense and blood
+P07711,CTSL,1,0,run1 only,Other or unclassified
+P08134,RHOC,1,0,run1 only,Signaling
+P08579,SNRPB2,1,0,run1 only,RNA processing
+P11117,ACP2,1,0,run1 only,Other or unclassified
+P13716,ALAD,1,0,run1 only,Metabolism and energy
+P14902,IDO1,1,0,run1 only,Immune defense and blood
+P16298,PPP3CB,1,0,run1 only,Signaling
+P16402,HIST1H1D,1,0,run1 only,"Chromatin, DNA and transcription"
+P20292,,1,0,run1 only,Other or unclassified
+P28340,POLD1,1,0,run1 only,"Chromatin, DNA and transcription"
+P30419,NMT1,1,0,run1 only,Metabolism and energy
+P31151,S100A7,1,0,run1 only,Other or unclassified
+P34949,MPI,1,0,run1 only,Metabolism and energy
+P42566,EPS15,1,0,run1 only,Transport and trafficking
+P42768,WAS,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+P43251,BTD,1,0,run1 only,Other or unclassified
+P46063,RECQL,1,0,run1 only,"Chromatin, DNA and transcription"
+P49750,YLPM1,1,0,run1 only,"Chromatin, DNA and transcription"
+P52789,HK2,1,0,run1 only,Metabolism and energy
+P52948,NUP98,1,0,run1 only,RNA processing
+P60983,GMFB,1,0,run1 only,Other or unclassified
+P67870,CSNK2B,1,0,run1 only,Signaling
+P68036,UBE2L3,1,0,run1 only,Protein folding and degradation
+Q12789,GTF3C1,1,0,run1 only,"Chromatin, DNA and transcription"
+Q13085,ACACA,1,0,run1 only,Metabolism and energy
+Q14151,SAFB2,1,0,run1 only,RNA processing
+Q14240,EIF4A2,1,0,run1 only,Translation and ribosome
+Q14571,ITPR2,1,0,run1 only,Signaling
+Q14739,LBR,1,0,run1 only,"Chromatin, DNA and transcription"
+Q15436,SEC23A,1,0,run1 only,Transport and trafficking
+Q16656,NRF1,1,0,run1 only,"Chromatin, DNA and transcription"
+Q27J81,INF2,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q30154,HLA-DRB5,1,0,run1 only,Immune defense and blood
+Q5TFE4,NT5DC1,1,0,run1 only,Other or unclassified
+Q5VWZ2,LYPLAL1,1,0,run1 only,Other or unclassified
+Q5VYY1,ANKRD22,1,0,run1 only,Other or unclassified
+Q6GMR7,FAAH2,1,0,run1 only,Metabolism and energy
+Q6PIF6,MYO7B,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q6PJT7,ZC3H14,1,0,run1 only,RNA processing
+Q6VY07,PACS1,1,0,run1 only,Other or unclassified
+Q6ZRQ5,MMS22L,1,0,run1 only,"Chromatin, DNA and transcription"
+Q7Z4S6,KIF21A,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q7Z7H5,TMED4,1,0,run1 only,Transport and trafficking
+Q86YP4,GATAD2A,1,0,run1 only,"Chromatin, DNA and transcription"
+Q8IVT5,KSR1,1,0,run1 only,Signaling
+Q8IXB1,DNAJC10,1,0,run1 only,Metabolism and energy
+Q8N5M4,TTC9C,1,0,run1 only,Other or unclassified
+Q8TBC4,UBA3,1,0,run1 only,Protein folding and degradation
+Q8TDN6,BRIX1,1,0,run1 only,RNA processing
+Q8WU90,ZC3H15,1,0,run1 only,Other or unclassified
+Q92552,MRPS27,1,0,run1 only,Translation and ribosome
+Q969H8,C19orf10,1,0,run1 only,Other or unclassified
+Q96A65,EXOC4,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q96AZ6,ISG20,1,0,run1 only,RNA processing
+Q96BX8,,1,0,run1 only,Other or unclassified
+Q96C01,FAM136A,1,0,run1 only,Other or unclassified
+Q96EY7,PTCD3,1,0,run1 only,Translation and ribosome
+Q96I24,FUBP3,1,0,run1 only,"Chromatin, DNA and transcription"
+Q96RS6,NUDCD1,1,0,run1 only,Immune defense and blood
+Q99447,PCYT2,1,0,run1 only,Metabolism and energy
+Q99471,PFDN5,1,0,run1 only,Protein folding and degradation
+Q99598,TSNAX,1,0,run1 only,"Chromatin, DNA and transcription"
+Q99614,TTC1,1,0,run1 only,Other or unclassified
+Q99653,CHP1,1,0,run1 only,"Cytoskeleton, adhesion and matrix"
+Q99856,ARID3A,1,0,run1 only,"Chromatin, DNA and transcription"
+Q99961,SH3GL1,1,0,run1 only,Transport and trafficking
+Q9BQA9,C17orf62,1,0,run1 only,Protein folding and degradation
+Q9BQI3,EIF2AK1,1,0,run1 only,Signaling
+Q9BRX8,FAM213A,1,0,run1 only,Other or unclassified
+Q9BVQ7,SPATA5L1,1,0,run1 only,RNA processing
+Q9BW27,NUP85,1,0,run1 only,RNA processing
+Q9BYC9,MRPL20,1,0,run1 only,Translation and ribosome
+Q9BZE4,GTPBP4,1,0,run1 only,RNA processing
+Q9H6Q4,NARFL,1,0,run1 only,Other or unclassified
+Q9H9J2,MRPL44,1,0,run1 only,Translation and ribosome
+Q9HCS7,XAB2,1,0,run1 only,RNA processing
+Q9NUV9,GIMAP4,1,0,run1 only,Signaling
+Q9NUY8,TBC1D23,1,0,run1 only,Other or unclassified
+Q9NX46,ADPRHL2,1,0,run1 only,"Chromatin, DNA and transcription"
+Q9NYB0,TERF2IP,1,0,run1 only,"Chromatin, DNA and transcription"
+Q9NZQ3,NCKIPSD,1,0,run1 only,Other or unclassified
+Q9UBI6,GNG12,1,0,run1 only,Signaling
+Q9UBK9,UXT,1,0,run1 only,Protein folding and degradation
+Q9UBR2,CTSZ,1,0,run1 only,Other or unclassified
+Q9UDY2,TJP2,1,0,run1 only,Other or unclassified
+Q9UJ68,MSRA,1,0,run1 only,Metabolism and energy
+Q9ULX3,NOB1,1,0,run1 only,Other or unclassified
+Q9UNN5,FAF1,1,0,run1 only,Other or unclassified
+Q9Y2L9,LRCH1,1,0,run1 only,Other or unclassified
+Q9Y3B3,TMED7,1,0,run1 only,Transport and trafficking
+Q9Y4Z0,LSM4,1,0,run1 only,RNA processing
+Q9Y5K8,ATP6V1D,1,0,run1 only,Metabolism and energy
+Q9Y624,F11R,1,0,run1 only,Immune defense and blood
+Q9Y676,MRPS18B,1,0,run1 only,Translation and ribosome
+O60841,EIF5B,0,5,run2 only,Translation and ribosome
+Q16740,CLPP,0,5,run2 only,Other or unclassified
+P46087,NOP2,0,4,run2 only,RNA processing
+O00264,PGRMC1,0,3,run2 only,Signaling
+P27707,DCK,0,3,run2 only,Metabolism and energy
+P53597,SUCLG1,0,3,run2 only,Metabolism and energy
+Q32P44,EML3,0,3,run2 only,"Cytoskeleton, adhesion and matrix"
+Q5JRX3,PITRM1,0,3,run2 only,Other or unclassified
+Q9HB07,C12orf10,0,3,run2 only,Other or unclassified
+Q9Y4E8,USP15,0,3,run2 only,Protein folding and degradation
+O94905,ERLIN2,0,2,run2 only,Metabolism and energy
+P10768,ESD,0,2,run2 only,Other or unclassified
+P48723,HSPA13,0,2,run2 only,Other or unclassified
+P49585,PCYT1A,0,2,run2 only,Metabolism and energy
+P49792,RANBP2,0,2,run2 only,RNA processing
+P61086,UBE2K,0,2,run2 only,Protein folding and degradation
+P61163,ACTR1A,0,2,run2 only,"Cytoskeleton, adhesion and matrix"
+P61254,RPL26,0,2,run2 only,Translation and ribosome
+Q08380,LGALS3BP,0,2,run2 only,"Cytoskeleton, adhesion and matrix"
+Q12996,CSTF3,0,2,run2 only,RNA processing
+Q15075,EEA1,0,2,run2 only,Other or unclassified
+Q16881,TXNRD1,0,2,run2 only,Metabolism and energy
+Q8NBM8,PCYOX1L,0,2,run2 only,Metabolism and energy
+Q92890,UFD1L,0,2,run2 only,Protein folding and degradation
+Q96A35,MRPL24,0,2,run2 only,Translation and ribosome
+Q96C36,PYCR2,0,2,run2 only,Metabolism and energy
+Q96II8,LRCH3,0,2,run2 only,Other or unclassified
+Q9NQW7,XPNPEP1,0,2,run2 only,Other or unclassified
+A6NIH7,UNC119B,0,1,run2 only,Transport and trafficking
+O43592,XPOT,0,1,run2 only,RNA processing
+O43818,RRP9,0,1,run2 only,RNA processing
+O60568,PLOD3,0,1,run2 only,Metabolism and energy
+O75153,CLUH,0,1,run2 only,RNA processing
+P00167,CYB5A,0,1,run2 only,Metabolism and energy
+P08243,ASNS,0,1,run2 only,Metabolism and energy
+P08397,HMBS,0,1,run2 only,Metabolism and energy
+P0C0L5,C4B,0,1,run2 only,Immune defense and blood
+P13984,GTF2F2,0,1,run2 only,"Chromatin, DNA and transcription"
+P13987,CD59,0,1,run2 only,Other or unclassified
+P17655,CAPN2,0,1,run2 only,Other or unclassified
+P24821,TNC,0,1,run2 only,"Cytoskeleton, adhesion and matrix"
+P39900,,0,1,run2 only,"Cytoskeleton, adhesion and matrix"
+P41214,EIF2D,0,1,run2 only,Translation and ribosome
+P51809,VAMP7,0,1,run2 only,Transport and trafficking
+P52701,MSH6,0,1,run2 only,"Chromatin, DNA and transcription"
+P53007,,0,1,run2 only,Transport and trafficking
+P54709,ATP1B3,0,1,run2 only,Transport and trafficking
+P57105,SYNJ2BP,0,1,run2 only,Other or unclassified
+P61962,DCAF7,0,1,run2 only,Protein folding and degradation
+P82650,MRPS22,0,1,run2 only,Translation and ribosome
+P98171,ARHGAP4,0,1,run2 only,Signaling
+Q00765,REEP5,0,1,run2 only,Other or unclassified
+Q12797,ASPH,0,1,run2 only,Metabolism and energy
+Q12846,STX4,0,1,run2 only,Transport and trafficking
+Q13217,DNAJC3,0,1,run2 only,Translation and ribosome
+Q13428,TCOF1,0,1,run2 only,Other or unclassified
+Q13526,PIN1,0,1,run2 only,Metabolism and energy
+Q15257,PPP2R4,0,1,run2 only,Metabolism and energy
+Q15678,PTPN14,0,1,run2 only,"Chromatin, DNA and transcription"
+Q15773,MLF2,0,1,run2 only,Other or unclassified
+Q2NL82,TSR1,0,1,run2 only,RNA processing
+Q5HYI8,RABL3,0,1,run2 only,Signaling
+Q66K74,MAP1S,0,1,run2 only,"Chromatin, DNA and transcription"
+Q7L5N7,LPCAT2,0,1,run2 only,Metabolism and energy
+Q86SZ2,TRAPPC6B,0,1,run2 only,Other or unclassified
+Q86U38,NOP9,0,1,run2 only,RNA processing
+Q86UV5,USP48,0,1,run2 only,Protein folding and degradation
+Q8NI27,THOC2,0,1,run2 only,RNA processing
+Q8TB24,,0,1,run2 only,Signaling
+Q96J01,THOC3,0,1,run2 only,RNA processing
+Q96PU8,QKI,0,1,run2 only,Translation and ribosome
+Q9BPZ7,MAPKAP1,0,1,run2 only,Other or unclassified
+Q9H1E5,TMX4,0,1,run2 only,Metabolism and energy
+Q9HAB8,PPCS,0,1,run2 only,Metabolism and energy
+Q9NQP4,PFDN4,0,1,run2 only,Protein folding and degradation
+Q9NRF9,POLE3,0,1,run2 only,"Chromatin, DNA and transcription"
+Q9NZN3,EHD3,0,1,run2 only,Transport and trafficking
+Q9UBF2,COPG2,0,1,run2 only,Transport and trafficking
+Q9UEU0,VTI1B,0,1,run2 only,Transport and trafficking
+Q9UNZ2,NSFL1C,0,1,run2 only,"Cytoskeleton, adhesion and matrix"
+Q9Y5J9,TIMM8B,0,1,run2 only,Protein folding and degradation
+Q9Y606,PUS1,0,1,run2 only,RNA processing
